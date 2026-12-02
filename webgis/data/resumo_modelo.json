@@ -1,0 +1,152 @@
+{
+ "cenarios": {
+  "0": "C0 — Situação atual",
+  "1": "C1 — BR-158/MT pavimentada + contorno TI",
+  "2": "C2 — C1 + PA-287/travessia Araguaia/TO-335 + FNS",
+  "3": "C3 — C2 + redistribuição multimodal"
+ },
+ "indicadores": {
+  "0": {
+   "Carga modelada (t/ano)": 17651865,
+   "Participação rodoferroviária (%)": 53.11354919154435,
+   "Participação rodo-hidroviária (%)": 2.986573939920796,
+   "Participação rodoviária pura (%)": 43.899876868534854,
+   "Carga via TIPA Palmeirante (t/ano)": 3058338,
+   "Carga destinada a Itaqui (t/ano)": 6244817,
+   "Carga que usa a BR-158 (t/ano)": 13881246,
+   "Custo médio ponderado (R$/t)": 257.0958921677681,
+   "Distância rodoviária média ponderada (km)": 991.6336107261187,
+   "Tempo médio ponderado (h)": 60.95973652642369,
+   "t·km rodoviárias (bilhões)": 17.504182626,
+   "Viagens de caminhão/ano (carregadas)": 477076,
+   "Eixo R. Cascalheira→Palmeirante (km rodoviários)": 935.8100000000001
+  },
+  "1": {
+   "Carga modelada (t/ano)": 17651863,
+   "Participação rodoferroviária (%)": 52.80710596949455,
+   "Participação rodo-hidroviária (%)": 3.1039726514985984,
+   "Participação rodoviária pura (%)": 44.08892137900685,
+   "Carga via TIPA Palmeirante (t/ano)": 3062575,
+   "Carga destinada a Itaqui (t/ano)": 6243684,
+   "Carga que usa a BR-158 (t/ano)": 13878435,
+   "Custo médio ponderado (R$/t)": 257.1315864563418,
+   "Distância rodoviária média ponderada (km)": 1016.4062794958244,
+   "Tempo médio ponderado (h)": 60.88529246459708,
+   "t·km rodoviárias (bilhões)": 17.941464398,
+   "Viagens de caminhão/ano (carregadas)": 477073,
+   "Eixo R. Cascalheira→Palmeirante (km rodoviários)": 1000.3300000000002
+  },
+  "2": {
+   "Carga modelada (t/ano)": 17651853,
+   "Participação rodoferroviária (%)": 60.71786344470464,
+   "Participação rodo-hidroviária (%)": 2.581202098159326,
+   "Participação rodoviária pura (%)": 36.70093445713603,
+   "Carga via TIPA Palmeirante (t/ano)": 5174904,
+   "Carga destinada a Itaqui (t/ano)": 7908975,
+   "Carga que usa a BR-158 (t/ano)": 14139402,
+   "Custo médio ponderado (R$/t)": 253.9835613632178,
+   "Distância rodoviária média ponderada (km)": 986.0451670428029,
+   "Tempo médio ponderado (h)": 63.28663145449942,
+   "t·km rodoviárias (bilhões)": 17.40552434,
+   "Viagens de caminhão/ano (carregadas)": 477075,
+   "Eixo R. Cascalheira→Palmeirante (km rodoviários)": 1023.8400000000001
+  },
+  "3": {
+   "Carga modelada (t/ano)": 17651855,
+   "Participação rodoferroviária (%)": 80.75811862266033,
+   "Participação rodo-hidroviária (%)": 1.2784831962419814,
+   "Participação rodoviária pura (%)": 17.96339818109768,
+   "Carga via TIPA Palmeirante (t/ano)": 4759077,
+   "Carga destinada a Itaqui (t/ano)": 11437275,
+   "Carga que usa a BR-158 (t/ano)": 14287805,
+   "Custo médio ponderado (R$/t)": 240.37277045953527,
+   "Distância rodoviária média ponderada (km)": 902.0253761998384,
+   "Tempo médio ponderado (h)": 70.75473738029233,
+   "t·km rodoviárias (bilhões)": 15.922421147,
+   "Viagens de caminhão/ano (carregadas)": 477080,
+   "Eixo R. Cascalheira→Palmeirante (km rodoviários)": 1023.8400000000001
+  }
+ },
+ "eixo": {
+  "0": {
+   "total": 935.8100000000001,
+   "seg": {
+    "158/MT": 417.87,
+    "158/PA": 125.55,
+    "411/PA": 38.59,
+    "Travessia (balsa) 411/TO": 8.03,
+    "442/TO": 63.79,
+    "348/TO": 20.3,
+    "235/TO": 18.12,
+    "436/TO": 8.29,
+    "437/TO": 19.08,
+    "239/TO": 42.76,
+    "336/TO": 43.660000000000004,
+    "335/TO": 129.77
+   }
+  },
+  "1": {
+   "total": 1000.3300000000002,
+   "seg": {
+    "158/MT": 482.3900000000001,
+    "158/PA": 125.55,
+    "411/PA": 38.59,
+    "Travessia (balsa) 411/TO": 8.03,
+    "442/TO": 63.79,
+    "348/TO": 20.3,
+    "235/TO": 18.12,
+    "436/TO": 8.29,
+    "437/TO": 19.08,
+    "239/TO": 42.76,
+    "336/TO": 43.660000000000004,
+    "335/TO": 129.77
+   }
+  },
+  "2": {
+   "total": 1023.8400000000001,
+   "seg": {
+    "158/MT": 482.3900000000001,
+    "158/PA": 299.31,
+    "287/PA": 94.33,
+    "PA-447/TO-336/PA": 6.88,
+    "PA-447/TO-336/TO": 11.16,
+    "335/TO": 129.77
+   }
+  },
+  "3": {
+   "total": 1023.8400000000001,
+   "seg": {
+    "158/MT": 482.3900000000001,
+    "158/PA": 299.31,
+    "287/PA": 94.33,
+    "PA-447/TO-336/PA": 6.88,
+    "PA-447/TO-336/TO": 11.16,
+    "335/TO": 129.77
+   }
+  }
+ },
+ "br158_uso": {
+  "0|Soja (em grão)": 9015912.50067017,
+  "0|Milho (em grão)": 4865331.551184341,
+  "1|Soja (em grão)": 9017332.330171045,
+  "1|Milho (em grão)": 4861100.495986618,
+  "2|Soja (em grão)": 9203845.406112147,
+  "2|Milho (em grão)": 4935554.578999375,
+  "3|Soja (em grão)": 9295145.87005794,
+  "3|Milho (em grão)": 4992661.1399952
+ },
+ "hidro_km": 1113.2716682007901,
+ "ferro_sul_km": 1622.1679851622664,
+ "rail_itaqui_km": {
+  "TIPA": 973.1810100413695,
+  "TIPN": 1243.6244663974733,
+  "ACA": 523.670001609472,
+  "MAB": 744.7635645698662
+ },
+ "acesso_terminal_km": {
+  "TIPA": 4.211094938924696,
+  "TIPN": 9.331919079727736,
+  "ACA": 9.959196455523573,
+  "MAB": 4.209006266280907
+ }
+}

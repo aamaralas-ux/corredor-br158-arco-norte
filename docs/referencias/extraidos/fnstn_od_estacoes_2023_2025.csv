@@ -1,0 +1,572 @@
+ano,mes,estacao_origem,uf_origem,estacao_destino,uf_destino,mercadoria,tu,tku,fonte,classificacao
+2023,01,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,33759.0,32725027.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,2840.0,3537220.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Suzano,MA,Pátio Esso,MA,Celulose,150352.0,92552782.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,7890.0,7648345.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9450.0,11770414.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,76368.0,55830500.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,77398.0,97014552.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,38839.0,48373971.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1107.0,1378768.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,73397.0,71688894.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,2274.0,2204350.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,1193.0,1485881.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Ponta da Madeira,MA,Suzano,MA,Celulose,160.0,96784.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Suzano,MA,Pátio Esso,MA,Celulose,96682.0,59514925.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,9024.0,8747611.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,7361.0,9168125.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,11230.0,14077610.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,29980.0,37340087.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,451167.0,441338037.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,106703.0,77649793.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,204861.0,256481696.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,1797.0,2238163.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Suzano,MA,Pátio Esso,MA,Celulose,134896.0,83038470.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,11200.0,10856966.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,7530.0,9378614.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,43057.0,53627491.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,924.0,1150842.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Ponta da Madeira Pêra do Píer,MA,Campinorte,GO,Prd. Siderúrgicos - Outros,1797.0,3186988.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,461533.0,451449998.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,271176.0,197363405.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,03,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,414864.0,518886010.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,2841.0,3538465.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Suzano,MA,Pátio Esso,MA,Celulose,139638.0,85957522.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,11231.0,10887016.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,21179.0,20530328.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10105.0,12585776.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,43110.0,53693501.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1013.0,1261691.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,347145.0,339700744.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,298240.0,217587476.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,04,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,470463.0,588533303.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,9893.0,9589996.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,2220.0,2765010.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Suzano,MA,Pátio Esso,MA,Celulose,129504.0,79719295.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,5218.0,5058182.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,15015.0,14555119.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8321.0,10363805.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,38844.0,48380200.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1661.0,2068775.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,375969.0,367596802.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,274153.0,199981947.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,05,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,485949.0,607793746.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,6125.0,5937403.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3176.0,3955708.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Suzano,MA,Pátio Esso,MA,Celulose,102512.0,63103721.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,18932.0,18352149.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9376.0,11677807.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,7754.0,7573331.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,7386.0,5399697.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,7652.0,9592332.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,43955.0,54745948.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1477.0,1839603.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,364096.0,356155885.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,262221.0,191212283.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,06,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,423807.0,530190886.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,2691.0,2608580.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,5337.0,6649575.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Suzano,MA,Pátio Esso,MA,Celulose,138008.0,84954136.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,10112.0,9802288.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,21061.0,20415943.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9238.0,11506841.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,294556.0,289114713.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,135158.0,98810223.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,205028.0,257017355.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,43556.0,54249962.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,739.0,920424.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,127737.0,125059991.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,104464.0,75937715.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,07,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,233732.0,292576173.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,15458.0,14984551.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4540.0,5654570.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Suzano,MA,Pátio Esso,MA,Celulose,133120.0,81945210.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,9893.0,9589996.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9629.0,11997500.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,410050.0,402449036.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,181631.0,132785328.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,293202.0,367332562.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,50735.0,63199964.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,4197.0,4068453.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1288.0,1604204.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,66650.0,65218327.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,52780.0,38315894.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,08,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,105660.0,132358367.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,3089.0,2994389.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4265.0,5312057.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Ponta da Madeira,MA,Suzano,MA,Celulose,74.0,44762.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Suzano,MA,Pátio Esso,MA,Celulose,142640.0,87805475.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,9920.0,9616170.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,11150.0,10808497.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,11271.0,14043325.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,444087.0,435907573.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,190209.0,139056456.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,261089.0,327210071.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,48811.0,60808508.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,4153.0,4025801.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,923.0,1149596.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,22232.0,21738962.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,64611.0,47055750.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,09,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,105264.0,131734951.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,28529.0,27655211.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4347.0,5414634.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Suzano,MA,Pátio Esso,MA,Celulose,143360.0,88248688.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,2948.0,2857707.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,3400.0,3295864.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8513.0,10609294.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,424187.0,416358356.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,158817.0,116106642.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,233664.0,292901347.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,48713.0,60680992.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,17282.0,16752685.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1197.0,1491357.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,19968.0,19554626.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Soja,3561.0,3497155.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,70306.0,51094243.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,10,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,73573.0,92122527.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,41239.0,39975928.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,1464.0,1824362.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Suzano,MA,Pátio Esso,MA,Celulose,127420.0,78436439.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,2938.0,2848014.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,3730.0,4646626.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Nacional,TO,Marabá,PA,Gasolina,328.0,312542.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,323894.0,317822790.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,100548.0,73507811.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,137967.0,172926288.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,14573.0,18153489.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Nacional,TO,Marabá,PA,Óleo Diesel,522.0,497399.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,2553.0,2474806.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,737.0,917933.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,59795.0,58597408.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,83849.0,61108852.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,11,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,66186.0,82968912.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,11066.0,10727069.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3511.0,4376216.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Ponta da Madeira,MA,Suzano,MA,Celulose,80.0,48392.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Suzano,MA,Pátio Esso,MA,Celulose,147402.0,90736838.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,9230.0,8947302.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Franco,MA,Ponta da Madeira,MA,Farelo de Soja,20065.0,14414134.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,4461.0,4324368.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,7392.0,9211221.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,161709.0,158547343.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,116502.0,85171335.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,44642.0,55961038.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,24810.0,30912298.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,17587.0,17048344.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1660.0,2068024.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,97.0,95077.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Ponta da Madeira Pêra do Píer,MA,Porto Franco,MA,Soja,194.0,141827.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,15986.0,11680984.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2023,12,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,91566.0,114784568.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,5160.0,5001958.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4602.0,5735438.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Suzano,MA,Pátio Esso,MA,Celulose,163878.0,100879035.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,5693.0,5518634.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,7482.0,9321435.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,4127.0,4053011.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Grãos - Milho,3415.0,3353775.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,17099.0,12500597.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,31383.0,39098431.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1846.0,2300680.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,66494.0,65003674.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,1731.0,1265485.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,15320.0,19139075.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,6704.0,6498668.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3833.0,4777197.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Suzano,MA,Pátio Esso,MA,Celulose,130320.0,80221603.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8858.0,11034990.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,198.0,248207.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,39103.0,48710772.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,8991.0,8715622.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1844.0,2298189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,422358.0,413127027.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,189664.0,138465007.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,201006.0,251521025.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4792.0,5972561.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Ponta da Madeira,MA,Suzano,MA,Celulose,400.0,241960.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Suzano,MA,Pátio Esso,MA,Celulose,144640.0,89036623.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,6448.0,6250510.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9209.0,11474336.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,41274.0,51419544.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2396.0,2986189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,536103.0,524537694.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,260638.0,190171585.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,447163.0,559521769.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,5160.0,5001958.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4602.0,5735438.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Suzano,MA,Pátio Esso,MA,Celulose,163878.0,100879035.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,5693.0,5518634.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,7482.0,9321435.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,4127.0,4053011.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Grãos - Milho,3415.0,3353775.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,17099.0,12500597.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,31383.0,39098431.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1846.0,2300680.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,66494.0,65003674.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,1731.0,1265485.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,01,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,15320.0,19139075.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,6704.0,6498668.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3833.0,4777197.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Suzano,MA,Pátio Esso,MA,Celulose,130320.0,80221603.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8858.0,11034990.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,198.0,248207.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,39103.0,48710772.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,8991.0,8715622.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1844.0,2298189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,422358.0,413127027.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,189664.0,138465007.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,201006.0,251521025.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4792.0,5972561.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Ponta da Madeira,MA,Suzano,MA,Celulose,400.0,241960.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Suzano,MA,Pátio Esso,MA,Celulose,144640.0,89036623.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,6448.0,6250510.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9209.0,11474336.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,41274.0,51419544.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2396.0,2986189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,536103.0,524537694.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,260638.0,190171585.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,03,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,447163.0,559521769.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,64.0,62039.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3115.0,3885394.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Suzano,MA,Pátio Esso,MA,Celulose,128308.0,78983068.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,24865.0,24103432.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,14674.0,14224563.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9073.0,11305426.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,36384.0,45328435.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2398.0,2989180.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,395842.0,387435336.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,270453.0,197340933.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,384348.0,481143855.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,64.0,62039.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3115.0,3885394.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Suzano,MA,Pátio Esso,MA,Celulose,128308.0,78983068.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,24865.0,24103432.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,14674.0,14224563.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9073.0,11305426.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,36384.0,45328435.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2398.0,2989180.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,395842.0,387435336.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,270453.0,197340933.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,04,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,384348.0,481143855.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4350.0,5423038.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Nacional,TO,Ponta da Madeira,MA,Álcool,85.0,105474.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Suzano,MA,Pátio Esso,MA,Celulose,132400.0,81501997.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,20251.0,19630750.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,11328.0,10981045.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8089.0,10078452.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,36090.0,44962323.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2572.0,3205392.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Palmeirante,TO,Ponta da Madeira,MA,Soja,60016.0,58177822.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,399812.0,391188144.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Ponta da Madeira,MA,Palmeirante,TO,Soja,1308.0,1267938.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Franco,MA,Ponta da Madeira,MA,Soja,8439.0,6062337.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,293690.0,214337726.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Nacional,TO,Ponta da Madeira,MA,Soja,34910.0,43318835.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,05,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,425760.0,532740375.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,6099.0,5912199.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4802.0,5986519.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Nacional,TO,Ponta da Madeira,MA,Álcool,171.0,212189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Suzano,MA,Pátio Esso,MA,Celulose,128160.0,78891963.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,134.0,129895.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,9239.0,8956026.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8358.0,10413411.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,36706.0,45729615.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2287.0,2850370.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Palmeirante,TO,Ponta da Madeira,MA,Soja,16168.0,15672802.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,386915.0,378877602.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Ponta da Madeira,MA,Palmeirante,TO,Soja,428.0,414891.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Franco,MA,Ponta da Madeira,MA,Soja,1395.0,1002127.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,251043.0,183263112.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Nacional,TO,Ponta da Madeira,MA,Soja,17349.0,21527886.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,06,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,372071.0,465482470.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3106.0,3875538.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Nacional,TO,Ponta da Madeira,MA,Álcool,171.0,212189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Suzano,MA,Pátio Esso,MA,Celulose,145280.0,89430590.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,6420.0,6223367.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,22086.0,21409549.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10752.0,13396652.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,276386.0,271237199.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,51189.0,37422842.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,53287.0,66799089.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,41409.0,51588464.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,3678.0,4581905.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Palmeirante,TO,Ponta da Madeira,MA,Soja,14673.0,14223594.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,112699.0,110337408.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Franco,MA,Ponta da Madeira,MA,Soja,1953.0,1402979.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,190124.0,138742804.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Nacional,TO,Ponta da Madeira,MA,Soja,5207.0,6461217.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,07,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,380940.0,476806640.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,8563.0,8300732.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4599.0,5733242.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Nacional,TO,Ponta da Madeira,MA,Álcool,170.0,210948.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Suzano,MA,Pátio Esso,MA,Celulose,154240.0,94946133.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,33389.0,32366360.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,8148.0,7898443.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8925.0,11121924.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,317533.0,311753314.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,65355.0,47779203.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,65070.0,81569926.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,37594.0,46835936.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,2857.0,3558876.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Palmeirante,TO,Ponta da Madeira,MA,Soja,1390.0,1347426.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,58673.0,57420463.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Franco,MA,Ponta da Madeira,MA,Soja,42.0,30171.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,128682.0,93677756.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Nacional,TO,Ponta da Madeira,MA,Soja,41233.0,51164872.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,08,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,325116.0,406883579.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,6999.0,6784634.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3948.0,4921982.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Suzano,MA,Pátio Esso,MA,Celulose,153280.0,94355182.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,6582.0,6380406.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10023.0,12492196.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,376033.0,369044837.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,147262.0,107659112.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,112091.0,140441297.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,41981.0,52302502.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4965.0,6184879.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Ponta da Madeira Pêra do Píer,MA,Campinorte,TO,Prd. Siderúrgicos - Outros,1936.0,3433505.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Palmeirante,TO,Ponta da Madeira,MA,Soja,100.0,96937.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,33902.0,33136407.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,84789.0,61643936.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Nacional,TO,Ponta da Madeira,MA,Soja,39218.0,48664517.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,09,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,252156.0,315320106.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3520.0,4392039.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Ponta da Madeira,MA,Suzano,MA,Celulose,370.0,223813.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Suzano,MA,Pátio Esso,MA,Celulose,117920.0,72588486.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Nacional,TO,Ponta da Madeira,MA,Farelo de Soja,11797.0,14638566.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,6550.0,6349385.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10237.0,12757977.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,401545.0,394165601.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,129908.0,94972084.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,120791.0,151412784.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,42432.0,52863735.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4608.0,5739747.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Ponta da Madeira Pêra do Píer,MA,Campinorte,TO,Prd. Siderúrgicos - Outros,2037.0,3612629.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,70344.0,68786624.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,7434.0,5394853.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Nacional,TO,Ponta da Madeira,MA,Soja,40974.0,50843487.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,10,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,221289.0,276606601.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,11685.0,11327110.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3688.0,4600322.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Suzano,MA,Pátio Esso,MA,Celulose,118720.0,73080945.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Nacional,TO,Ponta da Madeira,MA,Farelo de Soja,8631.0,10709966.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,17530.0,16993090.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10711.0,13347780.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,319013.0,313151782.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,101696.0,74347086.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,84610.0,106064722.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,41444.0,51637822.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,6125.0,5937402.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4424.0,5510580.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,42231.0,41365437.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,26367.0,19139076.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Nacional,TO,Ponta da Madeira,MA,Soja,19025.0,23607589.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,11,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,212965.0,266331418.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,1738.0,2169405.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Suzano,MA,Pátio Esso,MA,Celulose,145440.0,89529082.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,12197.0,11823429.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,3496.0,3388924.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9818.0,12234355.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,135218.0,132710795.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,99138.0,72477002.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,94742.0,118765910.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,29287.0,36490664.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,5524.0,6882086.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,9735.0,7116983.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2024,12,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,68946.0,86171984.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,6170.0,7695435.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Suzano,MA,Pátio Esso,MA,Celulose,109552.0,67437362.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Fosfato,7680.0,7542312.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8444.0,10522903.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,1661.0,1631219.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,255.0,319660.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,21182.0,26393856.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,5523.0,6880840.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,5319.0,5223640.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,2881.0,2106217.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,01,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,10867.0,13621786.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,6704.0,6498668.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3833.0,4777197.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Suzano,MA,Pátio Esso,MA,Celulose,130320.0,80221603.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8858.0,11034990.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,198.0,248207.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,39103.0,48710772.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,8991.0,8715622.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,1844.0,2298189.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,422358.0,413127027.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,189664.0,138465007.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,02,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,201006.0,251521025.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,5146.0,6422192.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Suzano,MA,Pátio Esso,MA,Celulose,139120.0,85638654.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,9421.0,9132453.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8944.0,11141947.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,47260.0,58867017.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,6820.0,6611117.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,3754.0,4676079.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Palmeirante,TO,Ponta da Madeira,MA,Soja,1429.0,1385231.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,453415.0,444550178.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Porto Franco,MA,Ponta da Madeira,MA,Soja,183.0,131462.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,287315.0,209691257.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,03,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,482189.0,603792523.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,6807.0,8490382.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Suzano,MA,Pátio Esso,MA,Celulose,125840.0,77463832.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,12697.0,12239908.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Fosfato,16132.0,15756124.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8627.0,10747984.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,236.0,231768.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,34697.0,43217937.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Óleo Diesel,444.0,553001.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4785.0,5960694.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Alvorada,TO,Porto Nacional,TO,Soja,17934.0,5775967.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Palmeirante,TO,Ponta da Madeira,MA,Soja,2219.0,2151035.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,418732.0,410565231.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,288911.0,210793491.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,04,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,478021.0,598625628.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,5584.0,6966104.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Ponta da Madeira,MA,Suzano,MA,Celulose,240.0,145176.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Suzano,MA,Pátio Esso,MA,Celulose,143620.0,88408737.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,33592.0,32498829.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,7093.0,8836951.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Gasolina,2937.0,3658033.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,42716.0,53204150.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,6914.0,6675990.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,6249.0,7783618.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Alvorada,TO,Porto Nacional,TO,Soja,29639.0,9545773.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Palmeirante,TO,Ponta da Madeira,MA,Soja,291.0,282087.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,480934.0,470979862.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,304820.0,222316451.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,05,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,271550.0,340002831.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,4247.0,5296416.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Suzano,MA,Pátio Esso,MA,Celulose,145760.0,89726066.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,32571.0,31573415.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,14735.0,14283696.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Fosfato,12866.0,12635338.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10293.0,12822251.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Gasolina,168.0,209244.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,46011.0,57309490.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,6180.0,5957520.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,3955.0,4926435.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Alvorada,TO,Porto Nacional,TO,Soja,29509.0,9503902.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Palmeirante,TO,Ponta da Madeira,MA,Soja,7169.0,6949426.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,516248.0,505485576.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,305884.0,223124204.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,06,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,339624.0,424980763.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3895.0,4855643.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Suzano,MA,Pátio Esso,MA,Celulose,137600.0,84702982.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,47382.0,45877327.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,4515.0,4352460.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Fosfato,3818.0,3729040.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,12138.0,15120199.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,139373.0,136655322.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,28767.0,20991165.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,83316.0,104437510.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Nacional,TO,Porto Franco,MA,Grãos - Milho,482.0,251845.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,37726.0,46989551.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,9127.0,8798428.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,3492.0,4351230.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Alvorada,TO,Porto Nacional,TO,Soja,6672.0,2148836.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Palmeirante,TO,Ponta da Madeira,MA,Soja,1263.0,1224316.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,224192.0,219604431.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,234649.0,170944120.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,07,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,295772.0,370154985.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,2928.0,3650148.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Suzano,MA,Pátio Esso,MA,Celulose,138826.0,85457676.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,29706.0,28796164.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Imperatriz,MA,Contêiner Cheio de 40 Pés,2254.0,1421147.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Imperatriz,MA,Contêiner Vazio de 40 Pés,478.0,301378.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Ponta da Madeira,MA,Palmeirante,TO,Fosfato,682.0,657448.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Fosfato,12575.0,12282002.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,12093.0,15064101.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,353983.0,346960904.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,18041.0,13184019.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,149724.0,187563668.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,46048.0,57354603.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,9614.0,9319542.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,6160.0,7672763.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Palmeirante,TO,Ponta da Madeira,MA,Soja,1761.0,1707064.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,100374.0,98248692.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,254221.0,185290117.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Ponta da Madeira,MA,Soja,675.0,837588.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,08,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,284558.0,356113214.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,2595.0,3236411.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Ponta da Madeira,MA,Suzano,MA,Celulose,80.0,48392.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Suzano,MA,Pátio Esso,MA,Celulose,141040.0,86820556.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,34405.0,33351242.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Imperatriz,MA,Contêiner Cheio de 40 Pés,1707.0,1076263.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Imperatriz,MA,Porto Nacional,TO,Contêiner Vazio de 40 Pés,2750.0,1733875.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Imperatriz,MA,Contêiner Vazio de 40 Pés,462.0,291291.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Ponta da Madeira Pêra do Píer,MA,Palmeirante,TO,Fosfato,6810.0,6651327.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9756.0,12153401.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,359717.0,352797682.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,4913.0,3591754.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,165083.0,206673120.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,45416.0,56567054.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Óleo Diesel,184.0,229172.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,8244.0,7947216.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4409.0,5491409.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Palmeirante,TO,Ponta da Madeira,MA,Soja,600.0,581623.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,114363.0,111809546.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,178485.0,129983079.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Ponta da Madeira,MA,Soja,9369.0,11625729.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,09,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,336985.0,421242195.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,51437.0,49585268.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3374.0,4207646.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Ponta da Madeira,MA,Suzano,MA,Celulose,80.0,48392.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Suzano,MA,Pátio Esso,MA,Celulose,141600.0,87165278.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,15231.0,14691021.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Imperatriz,MA,Contêiner Cheio de 40 Pés,2849.0,1796294.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Imperatriz,MA,Porto Nacional,TO,Contêiner Vazio de 40 Pés,5055.0,3187177.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Imperatriz,MA,Contêiner Vazio de 40 Pés,342.0,215631.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Itaqui Base Combustível,MA,Palmeirante,TO,Gasolina,158.0,153892.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,9546.0,11891734.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,391367.0,383184300.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,42943.0,53773058.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Itaqui Base Combustível,MA,Palmeirante,TO,Óleo Diesel,3915.0,3813210.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,45998.0,57294304.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,12643.0,12187852.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4230.0,5268465.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Ponta da Madeira Pêra do Píer,MA,Campinorte,TO,Prd. Siderúrgicos - Outros,2165.0,3839638.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Alvorada,TO,Porto Nacional,TO,Soja,6857.0,2208419.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,121634.0,118972181.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,158859.0,115802776.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Ponta da Madeira,MA,Soja,24915.0,30916325.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,10,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,360692.0,450780257.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,60505.0,58326820.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3050.0,3803685.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Ponta da Madeira,MA,Álcool,86.0,106714.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Suzano,MA,Pátio Esso,MA,Celulose,134800.0,82979375.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,8651.0,8339564.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Imperatriz,MA,Contêiner Cheio de 40 Pés,4268.0,2690974.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Imperatriz,MA,Porto Nacional,TO,Contêiner Vazio de 40 Pés,2261.0,1425560.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Imperatriz,MA,Contêiner Vazio de 40 Pés,88.0,55484.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Itaqui Base Combustível,MA,Palmeirante,TO,Gasolina,819.0,797706.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,8954.0,11154844.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,217638.0,213274202.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,10210.0,7464245.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,18928.0,23626997.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Itaqui Base Combustível,MA,Palmeirante,TO,Óleo Diesel,7308.0,7117992.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,35490.0,44204215.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,6014.0,5797496.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,5529.0,6887346.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,137089.0,134014862.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,18053.0,13178563.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Ponta da Madeira,MA,Soja,1904.0,2362620.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,11,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,255071.0,318747488.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Ponta da Madeira,MA,Palmeirante,TO,Adubo Fert em Geral a Granel  - Perigoso,31330.0,30202120.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Nacional,TO,Itaqui Base Combustível,MA,Álcool,3810.0,4748750.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Suzano,MA,Pátio Esso,MA,Celulose,149920.0,92286854.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Ponta da Madeira,MA,Palmeirante,TO,Cloreto de Potássio,7019.0,6766316.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Nacional,TO,Imperatriz,MA,Contêiner Cheio de 40 Pés,3468.0,2186574.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Imperatriz,MA,Porto Nacional,TO,Contêiner Vazio de 40 Pés,406.0,255983.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Nacional,TO,Imperatriz,MA,Contêiner Vazio de 40 Pés,66.0,41613.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Itaqui Base Combustível,MA,Palmeirante,TO,Gasolina,652.0,635048.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Itaqui Base Combustível,MA,Porto Nacional,TO,Gasolina,10038.0,12503698.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,250208.0,244850001.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Grãos - Milho,32695.0,40944234.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Itaqui Base Combustível,MA,Palmeirante,TO,Óleo Diesel,8542.0,8319908.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Itaqui Base Combustível,MA,Porto Nacional,TO,Óleo Diesel,28971.0,36083851.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Ponta da Madeira,MA,Palmeirante,TO,Outros - adubos e Fertilizantes,3829.0,3691156.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Nacional,TO,Itaqui Base Combustível,MA,Outros - Comb e derivado -  Perigoso,4856.0,6048148.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Palmeirante,TO,Ponta da Madeira Pêra do Píer,MA,Soja,68582.0,67015849.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Franco,MA,Ponta da Madeira Pêra do Píer,MA,Soja,158.0,115412.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO
+2025,12,Porto Nacional,TO,Ponta da Madeira Pêra do Píer,MA,Soja,66403.0,82939730.0,ANTT/SIADE Produção Origem-Destino,DADO OBSERVADO

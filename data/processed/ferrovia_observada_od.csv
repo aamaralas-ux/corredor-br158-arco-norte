@@ -1,0 +1,57 @@
+ano,estacao_origem,estacao_destino,grupo_produto,toneladas_uteis,distancia_rede_km,fonte,classificacao
+2023,Porto Nacional,Ponta da Madeira Pêra do Píer,soja,2675925,1244,ANTT/SIADE,DADO OBSERVADO
+2023,Palmeirante,Ponta da Madeira Pêra do Píer,soja,2369786,973,ANTT/SIADE,DADO OBSERVADO
+2023,Palmeirante,Ponta da Madeira Pêra do Píer,milho,2066237,973,ANTT/SIADE,DADO OBSERVADO
+2023,Porto Franco,Ponta da Madeira Pêra do Píer,soja,1604489,723,ANTT/SIADE,DADO OBSERVADO
+2023,Suzano,Pátio Esso,celulose,1585534,607,ANTT/SIADE,DADO OBSERVADO
+2023,Porto Nacional,Ponta da Madeira Pêra do Píer,milho,1271872,1244,ANTT/SIADE,DADO OBSERVADO
+2023,Porto Franco,Ponta da Madeira Pêra do Píer,milho,966619,723,ANTT/SIADE,DADO OBSERVADO
+2023,Itaqui Base Combustível,Porto Nacional,combustiveis,570899,1244,ANTT/SIADE,DADO OBSERVADO
+2023,Ponta da Madeira,Palmeirante,fertilizantes,384697,973,ANTT/SIADE,DADO OBSERVADO
+2023,Porto Nacional,Itaqui Base Combustível,combustiveis,50257,1244,ANTT/SIADE,DADO OBSERVADO
+2023,Porto Franco,Ponta da Madeira,soja,20065,723,ANTT/SIADE,DADO OBSERVADO
+2023,Ponta da Madeira Pêra do Píer,Palmeirante,soja,3561,973,ANTT/SIADE,DADO OBSERVADO
+2023,Ponta da Madeira Pêra do Píer,Campinorte,outros,1797,1759,ANTT/SIADE,DADO OBSERVADO
+2023,Porto Nacional,Marabá,combustiveis,850,944,ANTT/SIADE,DADO OBSERVADO
+2023,Ponta da Madeira,Suzano,celulose,314,616,ANTT/SIADE,DADO OBSERVADO
+2023,Ponta da Madeira Pêra do Píer,Porto Franco,soja,194,723,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Nacional,Ponta da Madeira Pêra do Píer,soja,4354917,1244,ANTT/SIADE,DADO OBSERVADO
+2024,Palmeirante,Ponta da Madeira Pêra do Píer,soja,3946170,973,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Franco,Ponta da Madeira Pêra do Píer,soja,2436836,723,ANTT/SIADE,DADO OBSERVADO
+2024,Suzano,Pátio Esso,celulose,2229732,607,ANTT/SIADE,DADO OBSERVADO
+2024,Palmeirante,Ponta da Madeira Pêra do Píer,milho,1833982,973,ANTT/SIADE,DADO OBSERVADO
+2024,Itaqui Base Combustível,Porto Nacional,combustiveis,749388,1244,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Franco,Ponta da Madeira Pêra do Píer,milho,628746,723,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Nacional,Ponta da Madeira Pêra do Píer,milho,530987,1244,ANTT/SIADE,DADO OBSERVADO
+2024,Ponta da Madeira,Palmeirante,fertilizantes,342019,973,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Nacional,Ponta da Madeira,soja,218344,1244,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Nacional,Itaqui Base Combustível,combustiveis,110318,1244,ANTT/SIADE,DADO OBSERVADO
+2024,Palmeirante,Ponta da Madeira,soja,92347,973,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Franco,Ponta da Madeira,soja,11829,723,ANTT/SIADE,DADO OBSERVADO
+2024,Ponta da Madeira Pêra do Píer,Palmeirante,milho,6830,973,ANTT/SIADE,DADO OBSERVADO
+2024,Ponta da Madeira Pêra do Píer,Campinorte,outros,3973,1759,ANTT/SIADE,DADO OBSERVADO
+2024,Ponta da Madeira,Palmeirante,soja,1736,973,ANTT/SIADE,DADO OBSERVADO
+2024,Ponta da Madeira,Suzano,celulose,1170,616,ANTT/SIADE,DADO OBSERVADO
+2024,Porto Nacional,Ponta da Madeira,combustiveis,597,1244,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Ponta da Madeira Pêra do Píer,soja,3382738,1244,ANTT/SIADE,DADO OBSERVADO
+2025,Palmeirante,Ponta da Madeira Pêra do Píer,soja,3063240,973,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Franco,Ponta da Madeira Pêra do Píer,soja,2223900,723,ANTT/SIADE,DADO OBSERVADO
+2025,Palmeirante,Ponta da Madeira Pêra do Píer,milho,1714183,973,ANTT/SIADE,DADO OBSERVADO
+2025,Suzano,Pátio Esso,celulose,1637998,607,ANTT/SIADE,DADO OBSERVADO
+2025,Itaqui Base Combustível,Porto Nacional,combustiveis,585402,1244,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Ponta da Madeira Pêra do Píer,milho,493142,1244,ANTT/SIADE,DADO OBSERVADO
+2025,Ponta da Madeira,Palmeirante,fertilizantes,478959,973,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Itaqui Base Combustível,combustiveis,109958,1244,ANTT/SIADE,DADO OBSERVADO
+2025,Alvorada,Porto Nacional,soja,90611,309,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Franco,Ponta da Madeira Pêra do Píer,milho,61931,723,ANTT/SIADE,DADO OBSERVADO
+2025,Ponta da Madeira Pêra do Píer,Palmeirante,fertilizantes,59881,973,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Ponta da Madeira,soja,36863,1244,ANTT/SIADE,DADO OBSERVADO
+2025,Itaqui Base Combustível,Palmeirante,combustiveis,21394,973,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Imperatriz,outros,15982,629,ANTT/SIADE,DADO OBSERVADO
+2025,Palmeirante,Ponta da Madeira,soja,14732,973,ANTT/SIADE,DADO OBSERVADO
+2025,Imperatriz,Porto Nacional,outros,10472,629,ANTT/SIADE,DADO OBSERVADO
+2025,Ponta da Madeira Pêra do Píer,Campinorte,outros,2165,1759,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Porto Franco,milho,482,521,ANTT/SIADE,DADO OBSERVADO
+2025,Ponta da Madeira,Suzano,celulose,400,616,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Franco,Ponta da Madeira,soja,183,723,ANTT/SIADE,DADO OBSERVADO
+2025,Porto Nacional,Ponta da Madeira,combustiveis,86,1244,ANTT/SIADE,DADO OBSERVADO

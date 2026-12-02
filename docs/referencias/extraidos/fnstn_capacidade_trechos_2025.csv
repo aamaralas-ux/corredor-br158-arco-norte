@@ -1,0 +1,20 @@
+linha,patio_a,patio_b,extensao_km,cap_instalada_trens_dia_cresc,cap_instalada_decresc,cap_vinculada_cresc,cap_vinculada_decresc,cap_ociosa_cresc,cap_ociosa_decresc,fonte,classificacao
+Açailândia - Porto Nacional,"Açailândia (QAL), km 0,000","Floresta (PFL), km 5,000",5,10.78,10.78,4.04,4.04,6.74,6.74,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Floresta (PFL), km 5,000","Cravinho (PCR), km 47,000",42,6.07,6.07,4.04,4.04,2.03,2.03,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Cravinho (PCR), km 47,000","João Lisboa (PJL), km 65,397",17,9.08,9.08,4.04,4.04,5.04,5.04,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"João Lisboa (PJL), km 65,397","Brado (PBR), km 87,769",22.372,16.33,16.33,4.04,4.04,12.29,12.29,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Brado (PBR), km 87,769","Imperatriz (PIZ), km 92,000",4.231,37.14,37.14,4.04,4.04,33.1,33.1,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Imperatriz (PIZ), km 92,000","Fazenda Maravilha (PFM), km 143,000",51,5.0,5.0,3.26,3.26,1.74,1.74,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Fazenda Maravilha (PFM), km 143,000","Porto Franco (PPF), km 200,000",57,4.9,4.9,3.26,3.26,1.64,1.64,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Porto Franco (PPF), km 200,000","Aguiarnópolis (PAN), km 217,000",17,11.03,11.03,3.89,3.89,7.14,7.14,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Aguiarnópolis (PAN), km 217,000","Brejão (PBJ), km 273,000",56,5.58,5.58,3.89,3.89,1.69,1.69,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Brejão (PBJ), km 273,000","Babaçulândia (PBB), km 311,000",38,8.11,8.11,3.89,3.89,4.22,4.22,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Babaçulândia (PBB), km 311,000","Araguaína (PAG), km 358,000",47,6.08,6.08,3.89,3.89,2.19,2.19,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Araguaína (PAG), km 358,000","Gavião (PGV), km 404,000",46,6.56,6.56,3.89,3.89,2.67,2.67,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Gavião (PGV), km 404,000","Palmeirante (PPT), km 451,000",47,6.66,6.66,3.89,3.89,2.77,2.77,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Palmeirante (PPT), km 451,000","Pratinha (PRT), km 500,000",49,6.21,6.21,2.65,2.65,3.56,3.56,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Pratinha (PRT), km 500,000","Guaraí (PGR), km 562,000",62,4.66,4.66,2.65,2.65,2.01,2.01,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Guaraí (PGR), km 562,000","Miracema (PMR), km 616,000",54,5.91,5.91,2.65,2.65,3.26,3.26,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Miracema (PMR), km 616,000","Paraíso (PRS), km 667,000",51,5.21,5.21,2.65,2.65,2.56,2.56,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Açailândia - Porto Nacional,"Paraíso (PRS), km 667,000","Porto Nacional (PPN), km 722,500",55.5,3.87,3.87,2.65,2.65,1.22,1.22,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL
+Ramal Suzano (PSU),"Suzano Entroncamento (P01), km 0,000","Suzano (PSU), km 22,000",22,6.42,6.42,0.85,0.85,5.57,5.57,"ANTT Declaração de Rede 2025 FNSTN, aba Entre Pátios",DADO OFICIAL

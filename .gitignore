@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+# > 100 MB (limite do GitHub). Baixar de novo: ver README, seção "Dados não versionados".
+data/raw/EXP_2025.csv

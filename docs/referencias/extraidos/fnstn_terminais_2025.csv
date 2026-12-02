@@ -1,0 +1,49 @@
+patio,terminal,mercadoria,cap_vagoes_dia,cap_tu_dia,horas_dia,carga_vg_h,carga_tu_h,descarga_vg_h,descarga_tu_h,fonte,classificacao
+"Figueirópolis (PFI, RMC)",Terminal Integrador de Figueirópolis,SOJA,120,11520,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Figueirópolis (PFI, RMC)",Terminal Integrador de Figueirópolis,MILHO,120,11520,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Guaraí (PGR, FNSTN)",Base Bunge - Guaraí,ALCOOL,10,480,24,0.4,20,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Imperatriz (PIZ, FNSTN)",Brado Logistica - Imperatriz,CNTR VAZIO 40 PES,42,2394,16,2.6,149.6,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Imperatriz (PIZ, FNSTN)",Fabrica Suzano (PIZ),CELULOSE,74,5920,24,6,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Palmeirante (PPT, FNSTN)",Terminal Integrador de Palmeirante,SOJA,208,20000,24,8.7,1270,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Palmeirante (PPT, FNSTN)",Terminal Integrador de Palmeirante,MILHO,208,20000,24,8.7,1400,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Palmeirante (PPT, FNSTN)",Terminal Nova Agri - PPT,MILHO SECO A GRANEL,80,7680,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Palmeirante (PPT, FNSTN)",Terminal Nova Agri - PPT,SOJA,80,7680,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",ADM - PPF,FARELO DE SOJA,36,3056,24,1.5,127.3,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",ADM - PPF,MILHO,59,5664,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",ADM - PPF,SOJA,59,5664,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Agrex - PPF,MILHO SECO A GRANEL,63,6048,24,6,576,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Agrex - PPF,SOJA,63,6048,24,6,576,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Brado Logistica - Paulo Freitas,CNTR CARREGADO 40 PES,42,1092,16,2.6,68.3,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Bunge - PPF,MILHO,69,6624,24,8,768,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Bunge - PPF,SOJA,69,6624,24,8,768,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Cargill - PPF,MILHO,63,6048,24,6,576,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Cargill - PPF,SOJA,63,6048,24,6,576,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Multigrain - PPF (Novo TIPF),MILHO,63,6048,24,6,576,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Franco (PPF, FNSTN)",Multigrain - PPF (Novo TIPF),SOJA,63,6048,24,6,576,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Alesat - PPN,BIODIESEL,4,256,12,0,0,0.3,21.3,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Alesat - PPN,GASOLINA,4,200,12,0,0,0.3,16.7,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Alesat - PPN,OLEO DIESEL,4,356,12,0,0,0.3,29.7,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base BR - PPN,ALCOOL,30,2550,12,2.5,212.5,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base BR - PPN,BIODIESEL,30,1920,12,2.5,160,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base BR - PPN,GASOLINA,30,1500,12,0,0,2.5,125,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base BR - PPN,OLEO DIESEL,30,2670,12,0,0,2.5,222.5,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Ipiranga - PPN,GASOLINA,15,750,12,0,0,1.3,62.5,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Ipiranga - PPN,OLEO DIESEL,15,1335,12,0,0,1.3,111.3,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Raizen - PPN,ALCOOL,10,850,24,0.4,35.4,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Raizen - PPN,BIODIESEL,10,640,24,0.4,26.7,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Raizen - PPN,GASOLINA,30,1500,12,0,0,2.5,125,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Raizen - PPN,OLEO DIESEL,30,2670,12,0,0,2.5,222.5,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base SP,OLEO DIESEL,5,445,24,0,0,0.2,18.5,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base SP Combustíveis - PPN,GASOLINA,3,150,24,0,0,0.1,6.3,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base SP Combustíveis - PPN,OLEO DIESEL,3,267,24,0,0,0.1,11.1,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Total,GASOLINA,5,250,24,0,0,0.2,10.4,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Total Combustíveis - PPN,GASOLINA,3,150,24,0,0,0.1,6.3,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Base Total Combustíveis - PPN,OLEO DIESEL,3,267,24,0,0,0.1,11.1,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Porto Nacional - Cavaco,CAVACO DE MADEIRA,20,740,12,1.7,61.7,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Terminal Agrex - PPN,FARELO DE SOJA,100,9576,24,5.7,504,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Terminal Agrex - PPN,MILHO,80,7680,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Terminal Agrex - PPN,SOJA,80,7680,24,5,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Terminal Integrador de Porto Nacional,SOJA,153,14688,24,13,1250,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Terminal Integrador de Porto Nacional,MILHO,153,14688,24,14.6,1400,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Porto Nacional (PPN, RMC)",Terminal Integrador de Porto Nacional,FARELO DE SOJA,100,9576,24,5.7,504,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL
+"Suzano (PSU, FNSTN)",Fabrica Suzano (PSU),CELULOSE,74,5920,24,6,480,0,0,"ANTT Declaração de Rede 2025 FNSTN, aba Terminais",DADO OFICIAL

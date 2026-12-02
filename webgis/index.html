@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corredor BR-158 Arco Norte</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+:root{
+  --bg:#f4f5f2; --panel:#ffffff; --ink:#1d2320; --muted:#5d665f; --line:#d9ddd6;
+  --accent:#0f6e56; --road:#c2410c; --rail:#1e40af; --ti:#a16207; --uc:#15803d; --warn:#b91c1c;
+  --chip:#eef1ec;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#121614; --panel:#1b201d; --ink:#e7ebe6; --muted:#9aa49c; --line:#2d3430;
+  --accent:#34d399; --road:#fb923c; --rail:#60a5fa; --ti:#fbbf24; --uc:#4ade80; --warn:#f87171; --chip:#252b27;
+}}
+:root[data-theme="dark"]{
+  --bg:#121614; --panel:#1b201d; --ink:#e7ebe6; --muted:#9aa49c; --line:#2d3430;
+  --accent:#34d399; --road:#fb923c; --rail:#60a5fa; --ti:#fbbf24; --uc:#4ade80; --warn:#f87171; --chip:#252b27;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:13px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+/* faixa de título */
+#topo{position:relative;z-index:1000;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:0 24px;background:#ffffff;color:#1b1b1b;border-bottom:1px solid #e3e6ea;
+  box-shadow:0 1px 2px rgba(15,35,70,.08),0 6px 16px -4px rgba(15,35,70,.22)}
+#topo .titulo{display:flex;align-items:center;gap:12px;min-width:0;font-family:Inter,system-ui,sans-serif}
+#topo .titulo h1{margin:0;font-size:19px;font-weight:600;letter-spacing:-.01em;color:#1b1b1b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#topo .titulo .br{display:inline-block;font-weight:800;color:#fff;background:#0e5a66;padding:2px 10px;border-radius:6px;margin:0 2px;
+  box-shadow:inset 0 -2px 0 rgba(0,0,0,.18);letter-spacing:.01em}
+#topo .titulo .sep{color:#8a94a6;font-weight:400}
+#topo .orgao{font-family:Inter,system-ui,sans-serif;text-transform:uppercase;text-align:right;line-height:1.1;white-space:nowrap;
+  padding-left:16px;border-left:3px solid #0e5a66}
+#topo .orgao span{display:block;font-weight:800;font-size:15px;letter-spacing:.04em;color:#0b2a30}
+#app{--ctrlw:290px;--infow:0px;position:relative;display:grid;grid-template-columns:var(--ctrlw) 1fr;height:calc(100vh - 64px);
+  transition:grid-template-columns .32s cubic-bezier(.4,0,.2,1)}
+#app.recolhido{--ctrlw:0px}
+#app.recolhido #ctrl{padding-left:0;padding-right:0;visibility:hidden}
+/* aba de abrir/fechar o painel de filtros */
+#toggleCtrl{position:absolute;z-index:960;top:50%;left:calc(var(--ctrlw) + var(--infow));transform:translateY(-50%);
+  width:18px;height:56px;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;
+  background:rgba(255,255,255,.92);border:1px solid #e3e6ea;border-left:0;border-radius:0 10px 10px 0;
+  box-shadow:3px 0 10px -3px rgba(15,35,70,.25);color:#9aa3b2;
+  transition:left .32s cubic-bezier(.4,0,.2,1),color .2s,width .2s,background .2s}
+#toggleCtrl:hover{color:#0e5a66;width:22px;background:#fff}
+#toggleCtrl:focus-visible{outline:3px solid #c2850c;outline-offset:2px}
+#toggleCtrl svg{width:10px;height:10px;transition:transform .32s cubic-bezier(.4,0,.2,1)}
+#app.recolhido #toggleCtrl svg{transform:rotate(180deg)}
+/* painéis laterais — mesma identidade da faixa de título (branco, Inter, azul-petróleo) */
+aside{--panel:#ffffff;--ink:#1b1b1b;--muted:#555f6d;--line:#e3e6ea;--chip:#f3f5f8;--accent:#0e5a66;
+  --brand:#0e5a66;--brand-dark:#0b2a30;--brand-light:#d6ecee;--focus:#c2850c;
+  position:relative;z-index:500;background:var(--panel);color:var(--ink);overflow:auto;padding:18px 18px 24px;
+  font-family:Inter,system-ui,sans-serif;font-size:13px}
+#ctrl{border-right:1px solid var(--line);box-shadow:1px 0 2px rgba(15,35,70,.06),6px 0 16px -6px rgba(15,35,70,.22)}
+#info{position:absolute;z-index:950;top:0;bottom:0;left:var(--ctrlw);width:380px;max-width:calc(100% - var(--ctrlw) - 40px);
+  border-right:1px solid var(--line);box-shadow:1px 0 2px rgba(15,35,70,.06),8px 0 22px -8px rgba(15,35,70,.3);
+  transform:translateX(-102%);visibility:hidden;transition:transform .3s cubic-bezier(.4,0,.2,1),left .32s cubic-bezier(.4,0,.2,1),visibility 0s linear .3s;padding-top:0}
+#app.detalhe{--infow:380px}
+#info{z-index:1100}
+#toggleCtrl{z-index:1110}
+.leaflet-left{transition:transform .3s cubic-bezier(.4,0,.2,1)}
+#app.detalhe .leaflet-left{transform:translateX(var(--infow))}
+#app.detalhe #info{transform:none;visibility:visible;transition:transform .3s cubic-bezier(.4,0,.2,1),left .32s cubic-bezier(.4,0,.2,1)}
+#info .topo-det{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 -18px;padding:12px 12px 10px 18px;background:#fff;border-bottom:1px solid var(--line)}
+#info .topo-det h1{margin:0;padding:0;border:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+#info .topo-det .fechar-det{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;color:#555f6d;font-size:19px;line-height:1;padding:0;cursor:pointer}
+#info .topo-det .fechar-det:hover{background:var(--brand-light);color:var(--brand);border-color:var(--brand)}
+#info .cab{margin-top:0!important}
+/* popup-resumo do trecho */
+.leaflet-popup.resumo .leaflet-popup-content-wrapper{border-radius:12px;box-shadow:0 12px 32px -8px rgba(15,35,70,.4);padding:0}
+.leaflet-popup.resumo .leaflet-popup-content{margin:0;width:300px!important;font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:#1b1b1b}
+.leaflet-popup.resumo a.leaflet-popup-close-button{top:8px;right:8px;width:24px;height:24px;font-size:18px;color:#555f6d;border-radius:50%}
+.leaflet-popup.resumo a.leaflet-popup-close-button:hover{background:#d6ecee;color:#0e5a66}
+.pp{padding:14px 16px 14px}
+.pp .pp-modo{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:100em;margin-bottom:6px}
+.pp .pp-modo.rodo{background:#fdebdd;color:#9a3412}.pp .pp-modo.ferro{background:#d6ecee;color:#1e40af}
+.pp h4{margin:0;font-size:17px;font-weight:800;color:#0e5a66;line-height:1.2;padding-right:18px}
+.pp h4 small{font-size:12px;color:#555f6d;font-weight:600}
+.pp .pp-sub{color:#555f6d;font-size:11.5px;margin:3px 0 10px;line-height:1.35}
+.pp dl{margin:0;padding:10px 0 0;border-top:1px solid #e3e6ea;display:grid;grid-template-columns:auto 1fr;gap:5px 10px}
+.pp dt{font-weight:700;color:#0b2a30;white-space:nowrap}
+.pp dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.pp dd small{color:#555f6d}
+.pp .pp-od{margin:10px 0 0;padding-top:8px;border-top:1px solid #e3e6ea;font-size:12px;line-height:1.45}
+.pp .pp-od b{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#0e5a66;margin-top:4px}
+.pp .pp-bt{margin-top:12px;width:100%;border:0;border-radius:8px;background:#0b2a30;color:#fff;font:700 13px Inter,system-ui,sans-serif;padding:9px 12px;cursor:pointer}
+.pp .pp-bt:hover{background:#0e5a66}
+.pp .pp-bt:focus-visible{outline:3px solid #c2850c;outline-offset:2px}
+aside h1{font-size:16px;font-weight:700;color:var(--brand-dark);margin:0 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:-.005em}
+aside h2:first-child,aside .orgao-mob + h2{margin-top:0}
+aside h2{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dark);margin:20px 0 8px}
+aside h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--brand)}
+aside .sub{color:var(--muted);font-size:12.5px;line-height:1.5;margin:8px 0 4px}
+aside label{display:flex;gap:8px;align-items:flex-start;padding:4px 0;cursor:pointer;line-height:1.35}
+aside input[type=checkbox]{accent-color:var(--brand);width:15px;height:15px;margin:1px 0 0;flex:none}
+aside select{width:100%;height:34px;padding:0 30px 0 10px;font:inherit;font-size:13px;font-weight:500;color:var(--ink);background:#fff;
+  border:1px solid #888;border-radius:6px;appearance:none;-webkit-appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231351b4' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 10px center}
+aside select:hover{border-color:var(--brand)}
+aside select:focus-visible,aside button:focus-visible,aside input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+aside .btns{display:flex;flex-wrap:wrap;gap:6px}
+aside button{font:inherit;font-size:12.5px;font-weight:600;color:var(--brand);background:#fff;border:1px solid var(--brand);border-radius:100em;padding:5px 14px;cursor:pointer;transition:background .15s}
+aside button:hover{background:var(--brand-light)}
+aside button[aria-pressed="true"]{background:var(--brand);color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+aside button[aria-pressed="true"]::before{content:"✓";margin-right:6px;font-weight:800}
+aside button[aria-pressed="true"]:hover{background:#0c326f}
+.rotulo-sel{background:#fff;border:1px solid #0e5a66;color:#0b2a30;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:11px;
+  border-radius:6px;padding:2px 7px;box-shadow:0 2px 6px rgba(15,35,70,.18)}
+.rotulo-sel::before{display:none}
+#legenda div,#ctrl > div:not(.btns):not(.kpi){font-size:12.5px;padding:2px 0}
+aside .kpi{display:grid;grid-template-columns:1fr auto;gap:6px 10px;font-size:12.5px;background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+aside .kpi span:nth-child(odd){color:var(--muted)}
+aside .kpi span:nth-child(even){font-weight:700;color:var(--brand-dark);text-align:right;font-variant-numeric:tabular-nums}
+aside .note{font-size:11.5px;line-height:1.5;color:var(--muted);background:#f8fafd;border-left:3px solid var(--brand);border-radius:0 6px 6px 0;padding:8px 10px;margin-top:12px}
+/* painel do trecho */
+#info .item{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+#info .item:last-child{border-bottom:0}
+#info .item b{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);margin-bottom:4px}
+aside .tag{display:inline-block;font-size:10.5px;font-weight:600;padding:1px 8px;border-radius:100em;background:var(--brand-light);border:0;margin-left:4px;color:var(--brand)}
+aside table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:4px}
+aside td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+aside td:first-child{color:var(--muted);width:42%}
+aside tr:nth-child(even) td{background:#fafbfc}
+#map{height:100%;background:var(--bg)}
+.sw{display:inline-block;width:18px;height:0;border-top:4px solid;vertical-align:middle;margin-right:6px}
+.box{display:inline-block;width:12px;height:12px;border:2px solid;vertical-align:middle;margin-right:6px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+td{padding:3px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.leaflet-container{font-family:Inter,system-ui,sans-serif}
+.arrow{color:var(--ink);font-size:13px;line-height:13px;text-shadow:0 0 2px var(--bg)}
+.leaflet-popup-content{font-size:12.5px;font-family:Inter,system-ui,sans-serif}
+.leaflet-popup-content b{color:#0b2a30}
+#veu{display:none}
+.orgao-mob{display:none}
+/* ---- celular e tablet: mapa em tela cheia; filtros em gaveta sobre o mapa; detalhes em folha inferior ---- */
+@media (max-width:900px){
+  html,body{height:100%;overflow:hidden}
+  body{display:flex;flex-direction:column}
+  #topo{height:auto;min-height:52px;padding:6px 12px;gap:10px;flex:none}
+  #topo .titulo h1{font-size:14px;line-height:1.2;white-space:normal}
+  #topo .titulo .br{padding:1px 7px}
+  #topo .orgao{padding-left:8px;border-left-width:2px;white-space:normal;width:96px;flex:none}
+  #topo .orgao span{font-size:10px;letter-spacing:.03em;line-height:1.15}
+  #app{flex:1;min-height:0;height:auto;display:block;--ctrlw:0px}
+  #map{position:absolute;inset:0}
+  #ctrl{position:absolute;top:0;bottom:0;left:0;width:min(320px,86vw);z-index:1200;padding:16px 16px 28px;
+    transform:translateX(-104%);visibility:hidden;transition:transform .3s cubic-bezier(.4,0,.2,1),visibility 0s linear .3s;
+    box-shadow:8px 0 24px -8px rgba(15,35,70,.45)}
+  #app:not(.recolhido) #ctrl{transform:none;visibility:visible;transition:transform .3s cubic-bezier(.4,0,.2,1)}
+  #app.recolhido #ctrl{padding:16px 16px 28px}
+  #veu{display:block;position:absolute;inset:0;z-index:1150;background:rgba(7,29,65,.35);opacity:0;pointer-events:none;transition:opacity .3s}
+  #app:not(.recolhido) #veu{opacity:1;pointer-events:auto}
+  #toggleCtrl{z-index:990;left:0;height:64px;width:22px;transition:left .3s cubic-bezier(.4,0,.2,1)}
+  #app:not(.recolhido) #toggleCtrl{left:min(320px,86vw);z-index:1210}
+  #app.detalhe .leaflet-left{transform:none}
+  #info{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;max-width:none;height:72vh;height:72dvh;z-index:1300;
+    border-radius:14px 14px 0 0;box-shadow:0 -10px 30px -10px rgba(15,35,70,.45)}
+  #app.detalhe #info{transform:none}
+  aside.pop-leg{width:min(300px,calc(100vw - 72px))}
+  .leaflet-popup.resumo .leaflet-popup-content{width:min(300px,calc(100vw - 70px))!important}
+  .leaflet-control-attribution{font-size:9px}
+}
+@media (max-width:420px){
+  #topo .orgao{display:none}
+  .orgao-mob{display:block;margin:-4px 0 14px;padding:0 0 10px 10px;border-left:3px solid #0e5a66;border-bottom:1px solid var(--line);font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#0b2a30}
+  .barra-ferr{gap:6px}
+  .barra-ferr > button{width:36px;height:36px}
+  .barra-ferr > button::after{display:none}
+}
+
+/* ---- O/D: arcos, seleção de origem e Sankey (prévia A+B+D) ---- */
+.od-seta{width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:11px solid currentColor;transform-origin:50% 60%}
+.od-rotulo{background:rgba(255,255,255,.95);border:1px solid #c5d4eb;color:#0b2a30;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:11px;border-radius:6px;padding:2px 7px;box-shadow:0 2px 6px rgba(15,35,70,.15)}
+.od-rotulo::before{display:none}
+.od-chip{display:none;align-items:center;gap:8px;background:#fff;border:1px solid #0e5a66;border-radius:100em;padding:5px 6px 5px 14px;
+  font:600 12.5px Inter,system-ui,sans-serif;color:#0b2a30;box-shadow:0 4px 14px -4px rgba(15,35,70,.35)}
+.od-chip.on{display:flex}
+.od-chip button{border:0;background:#d6ecee;color:#0e5a66;width:22px;height:22px;border-radius:50%;cursor:pointer;font-size:13px;line-height:1}
+.od-chip button:hover{background:#0e5a66;color:#fff}
+.sankey-card{background:rgba(255,255,255,.97);border:1px solid #e3e6ea;border-radius:10px;box-shadow:0 8px 24px -6px rgba(15,35,70,.35);
+  font-family:Inter,system-ui,sans-serif;width:470px;max-width:calc(100vw - 720px);min-width:340px}
+.sankey-card header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px 6px 14px;border-bottom:1px solid #eef1f5}
+.sankey-card h3{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0b2a30}
+.sankey-card h3 small{display:block;font-size:11px;font-weight:500;letter-spacing:0;text-transform:none;color:#555f6d}
+.sankey-card .min{border:1px solid #0e5a66;background:#fff;color:#0e5a66;border-radius:100em;font:600 11.5px Inter,sans-serif;padding:3px 10px;cursor:pointer}
+.sankey-card .min:hover{background:#d6ecee}
+.sankey-card.fechado svg,.sankey-card.fechado .leg{display:none}
+.sankey-card.oculto{display:none}
+.sankey-card svg{display:block;width:100%;height:auto}
+.sankey-card .leg{display:flex;gap:12px;padding:0 14px 8px;font-size:11px;color:#555f6d}
+.sankey-card .leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.sk-link{fill:none;stroke-opacity:.38;transition:stroke-opacity .15s}
+.sk-link:hover{stroke-opacity:.7}
+.sk-node{fill:#0b2a30}
+.sk-lab{font-size:10.5px;fill:#1b1b1b;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.sk-val{font-size:9.5px;fill:#555f6d;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+@media (max-width:900px){.sankey-card{display:none}}
+
+/* ---- painel do trecho (v1.3) ---- */
+#info .cab{position:relative;margin:-18px -18px 12px;padding:16px 18px 14px;background:linear-gradient(180deg,#f3f7fd,#fff);border-bottom:1px solid var(--line)}
+#info .cab .modo{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:100em;margin-bottom:6px}
+#info .cab .modo.rodo{background:#fdebdd;color:#9a3412}
+#info .cab .modo.ferro{background:#d6ecee;color:#1e40af}
+#info .cab .tit{font-size:22px;font-weight:800;color:var(--brand-dark);letter-spacing:-.01em;line-height:1.15}
+#info .cab .tit small{font-size:14px;font-weight:600;color:var(--muted)}
+#info .cab .subt{font-size:12.5px;color:var(--muted);margin:4px 0 8px;line-height:1.4}
+#info .cab .selos{display:flex;flex-wrap:wrap;gap:4px}
+#info .cab .selos .tag{margin:0}
+#info .cab .fechar{position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;color:#555f6d;font-size:18px;line-height:1;padding:0;cursor:pointer}
+#info .cab .fechar:hover{background:var(--brand-light);color:var(--brand);border-color:var(--brand)}
+#info .cab .centrar{margin-top:10px;padding:4px 12px;font-size:12px}
+aside .tag.ok{background:#e3f5e1;color:#166534}
+aside .tag.alerta{background:#fde7e7;color:#b91c1c}
+aside .tag.est{background:#fff4d6;color:#8a5a00}
+#info .kpis3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 10px}
+#info .kpis3 div{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:8px 9px;display:flex;flex-direction:column;gap:1px;min-width:0}
+#info .kpis3 span{font-size:10.5px;color:var(--muted);font-weight:600;line-height:1.2}
+#info .kpis3 b{font-size:17px;font-weight:800;color:var(--brand-dark);font-variant-numeric:tabular-nums;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#info .kpis3 small{font-size:10.5px;color:var(--muted)}
+#info details{border-top:1px solid var(--line)}
+#info details summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:10px 0;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dark)}
+#info details summary::-webkit-details-marker{display:none}
+#info details summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--brand);border-bottom:2px solid var(--brand);transform:rotate(45deg);transition:transform .2s;margin-right:4px}
+#info details[open] summary::after{transform:rotate(-135deg)}
+#info details .item{padding:8px 0 10px;border-bottom:1px dashed #edf0f4}
+#info details .item:last-child{border-bottom:0}
+#info .item ul{margin:2px 0 0;padding-left:18px}
+#info .item li{margin:2px 0}
+#info .alerta{color:#b91c1c}
+.sent{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px 8px;margin:6px 0 4px;font-size:12px}
+.sent span{color:var(--muted)}
+.sent em{font-style:normal;font-weight:700;color:var(--brand-dark);font-variant-numeric:tabular-nums;text-align:right}
+.pbar{display:block;height:8px;background:#eef1f5;border-radius:100em;overflow:hidden}
+.pbar i{display:block;height:100%;border-radius:100em}
+
+/* modo de análise (segmentado) */
+aside .seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--brand);border-radius:100em;padding:3px;gap:3px;background:#fff}
+aside .seg button{border:0;border-radius:100em;padding:6px 10px;font-weight:700;background:transparent;color:var(--brand)}
+aside .seg button:hover{background:var(--brand-light)}
+aside .seg button[aria-pressed="true"]{background:var(--brand);color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+aside .seg button[aria-pressed="true"]::before{content:none}
+aside .seg2 button{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 8px;border-radius:16px;font-size:14px;line-height:1.1}
+aside .seg2{border-radius:20px}
+aside .seg.multi button[aria-pressed="true"]::before{content:"✓";margin-right:5px;font-weight:800}
+aside .seg2 button small{font-size:10.5px;font-weight:600;opacity:.85;letter-spacing:0}
+/* Sankey arrastável */
+.sankey-card header{cursor:grab;user-select:none;touch-action:none}
+.sankey-card.arrastando{box-shadow:0 18px 40px -8px rgba(15,35,70,.45);opacity:.97}
+.sankey-card.arrastando header{cursor:grabbing}
+.sankey-card.solto{position:absolute;z-index:800;margin:0}
+.sankey-card .grip{flex:none;width:10px;height:16px;margin-right:2px;opacity:.5;
+  background:radial-gradient(circle,#555f6d 1.2px,transparent 1.4px) 0 0/5px 5px}
+.sankey-card header:hover .grip{opacity:.9}
+.sankey-card h3{flex:1}
+
+/* barra de ferramentas do mapa */
+.barra-ferr{display:flex;flex-direction:column;gap:8px}
+.barra-ferr > button{position:relative;width:38px;height:38px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;
+  background:#fff;color:#0b2a30;border:1px solid #d5dce6;border-radius:9px;box-shadow:0 2px 6px -1px rgba(15,35,70,.18);transition:background .15s,color .15s,border-color .15s}
+.barra-ferr > button svg{width:19px;height:19px}
+.barra-ferr > button:hover{border-color:#0e5a66;color:#0e5a66;background:#f3f7fd}
+.barra-ferr > button[aria-pressed="true"]{background:#0b2a30;color:#fff;border-color:#0b2a30}
+.barra-ferr > button[aria-pressed="true"]:hover{background:#0c326f}
+.barra-ferr > button:focus-visible{outline:3px solid #c2850c;outline-offset:2px}
+.barra-ferr > button::after{content:attr(data-tip);position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%) translateX(4px);white-space:nowrap;
+  background:#0b2a30;color:#fff;font:600 11.5px Inter,system-ui,sans-serif;padding:4px 8px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
+.barra-ferr > button:hover::after,.barra-ferr > button:focus-visible::after{opacity:1;transform:translateY(-50%)}
+#btLimpar:hover{color:#b91c1c;border-color:#b91c1c;background:#fdf2f2}
+/* pop-up de legenda e indicadores (ao lado da barra) */
+.barra-ferr{position:relative}
+aside.pop-leg{position:absolute;right:calc(100% + 10px);top:0;width:300px;overflow:auto;padding:0 16px 16px;cursor:auto;
+  border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px -8px rgba(15,35,70,.4);z-index:900}
+aside.pop-leg[hidden]{display:none}
+.pop-leg .pop-topo{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;margin:0 -16px 4px;padding:10px 10px 8px 16px;
+  background:#fff;border-bottom:1px solid var(--line);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dark)}
+aside .pop-fechar{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:17px;line-height:1;padding:0}
+aside .pop-fechar:hover{background:var(--brand-light);color:var(--brand);border-color:var(--brand)}
+.barra-ferr:has(.pop-leg:not([hidden])) button::after{display:none}
+aside.pop-busca{overflow:visible;padding-bottom:12px}
+.pop-busca .busca-geo{margin-top:12px}
+.pop-leg h2{margin:14px 0 8px}
+#legenda{margin-top:10px}
+.busca-geo{position:relative;margin:10px 0 4px;padding:10px 10px 8px;background:var(--brand-light);border-radius:10px}
+.busca-rot{display:block;padding:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-dark);cursor:default}
+.busca-campo{position:relative}
+.busca-campo svg{position:absolute;left:10px;top:50%;width:16px;height:16px;transform:translateY(-50%);color:var(--brand);pointer-events:none}
+aside .busca-campo input{width:100%;height:36px;padding:0 10px 0 34px;font:inherit;font-size:13px;color:var(--ink);background:#fff;border:1.5px solid var(--brand);border-radius:8px;outline:none}
+aside .busca-campo input:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+aside .busca-campo input::placeholder{color:#7a8594}
+.busca-dica{margin:6px 0 0;font-size:11px;color:var(--muted)}
+#buscaRes{list-style:none;margin:6px 0 0;padding:4px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 20px -8px rgba(15,35,70,.35);max-height:240px;overflow:auto}
+#buscaRes li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 8px;border-radius:6px;cursor:pointer;font-size:12.5px}
+#buscaRes li[aria-selected="true"],#buscaRes li:hover{background:var(--brand-light)}
+#buscaRes li b{font-weight:700;color:var(--brand-dark)}
+#buscaRes li small{flex:none;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--brand);background:#eef3fb;border-radius:100em;padding:1px 7px}
+#buscaRes li.vazio{cursor:default;color:var(--muted)}
+#buscaRes li.vazio:hover{background:none}
+/* rótulo dos empreendimentos do PNL 2050 */
+.pnl-tag{display:inline-block;transform:translate(-50%,-50%);font:800 11px Inter,system-ui,sans-serif;letter-spacing:.03em;color:#fff;background:#5b2a86;
+  border:1.5px solid #fff;border-radius:3px;padding:2px 6px;white-space:nowrap;box-shadow:0 2px 6px rgba(15,35,70,.35);cursor:pointer}
+.pnl-tag:hover{background:#3e1a5e}
+.pnl-tag.esq{transform:translate(calc(-100% - 4px),-50%)}
+.pnl-tag.dir{transform:translate(4px,-50%)}
+.pnl-tag.pnl-leg{transform:none;margin-right:6px;font-size:10px;padding:1px 5px;box-shadow:none;cursor:default;vertical-align:middle}
+/* limites estaduais e rótulos de municípios (segundo plano) */
+.rot-uf,.rot-mun{display:inline-block;transform:translate(-50%,-50%)}
+.rot-uf{font:800 15px Inter,system-ui,sans-serif;letter-spacing:.2em;color:rgba(110,120,134,.55);white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff;pointer-events:none}
+.rot-mun{font:600 11px Inter,system-ui,sans-serif;color:#3f4a5a;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff;pointer-events:none;animation:rotIn .45s ease-out both}
+.rot-mun.g1{font-size:12.5px;font-weight:700;color:#2b3442}
+.rot-mun.g3{font-size:10.5px;font-weight:500;color:#5b6573}
+.rot-mun.achado{font-size:13px;font-weight:800;color:#0b2a30;transform:translate(-50%,10px)}
+@keyframes rotIn{from{opacity:0}to{opacity:1}}
+.pulso-busca{width:18px;height:18px;border-radius:50%;background:rgba(19,81,180,.25);border:2px solid #0e5a66;box-shadow:0 0 0 0 rgba(19,81,180,.5);animation:pulso 1.6s ease-out 3}
+@keyframes pulso{to{box-shadow:0 0 0 22px rgba(19,81,180,0)}}
+@media (prefers-reduced-motion:reduce){.rot-mun,.pulso-busca{animation:none}}
+#legVmd{margin:6px 0 4px;font-size:12px}
+#legVmd b{display:block;font-weight:700;color:var(--brand-dark);margin-bottom:3px}
+#legVmd ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
+#legVmd li{display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+#legVmd li span{width:12px;height:12px;border-radius:2px;flex:none}
+.barra-ferr > button.bt-txt{font:800 12px Inter,system-ui,sans-serif;letter-spacing:.04em}
+/* documento em tela cheia */
+.aviso{position:absolute;left:50%;bottom:26px;transform:translate(-50%,10px);z-index:1200;background:#0b2a30;color:#fff;
+  font:600 12.5px Inter,system-ui,sans-serif;padding:8px 14px;border-radius:100em;box-shadow:0 8px 20px -6px rgba(15,35,70,.45);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.aviso.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header id="topo">
+  <div class="titulo"><h1>Análise do Corredor Logístico <span class="br">BR-158</span> <span class="sep">/</span> Arco Norte</h1></div>
+  <div class="orgao" aria-label="Análise independente"><span>Análise independente</span></div>
+</header>
+<div id="app" class="recolhido">
+<aside id="ctrl">
+  <div class="orgao-mob">Análise independente · dados públicos</div>
+
+  <h2>Análise</h2>
+  <div class="seg" role="group" aria-label="Modo de análise">
+    <button type="button" data-modo="central" aria-pressed="true" title="Destaca apenas BR-158, PA-287, TO-335, FNS e EFC">Central</button>
+    <button type="button" data-modo="geral" aria-pressed="false" title="Toda a rede da área de estudo">Geral</button>
+  </div>
+  <h2>Cenário</h2>
+  <div class="seg seg2" role="group" aria-label="Cenário">
+    <button type="button" data-cen="0" aria-pressed="true" title="Atual (C0) — situação atual da rede">Atual<small>Rede existente</small></button>
+    <button type="button" data-cen="2" aria-pressed="false" title="Rodoferroviário (C2) — BR-158/MT pavimentada + contorno TI + PA-287/travessia do Araguaia/TO-335 + FNS">Rodoferroviário<small>Corredor integrado</small></button>
+  </div>
+  <h2>Produto</h2>
+  <div class="seg multi" role="group" aria-label="Produto (seleção múltipla)">
+    <button type="button" data-prod="soja" aria-pressed="true">Soja</button>
+    <button type="button" data-prod="milho" aria-pressed="true">Milho</button>
+  </div>
+  <h2>Modal</h2>
+  <div class="seg multi" role="group" aria-label="Modal (seleção múltipla)">
+    <button type="button" data-modal="rodo" aria-pressed="true" title="Fluxos rodoviários e cadeias que começam por rodovia (inclui rodo-hidroviária)">Rodoviário</button>
+    <button type="button" data-modal="ferro" aria-pressed="true" title="Fluxo ferroviário observado (ANTT) e cadeias rodoferroviárias">Ferroviário</button>
+  </div>
+
+  <h2>Camadas</h2>
+  <label><input type="checkbox" data-l="fluxo" checked> Fluxo de carga (rodovia: modelo · ferrovia: ANTT)</label>
+  <label><input type="checkbox" data-l="setas" checked> Sentido do fluxo</label>
+  <label><input type="checkbox" data-l="base" checked> Rede rodoviária de simulação</label>
+  <label><input type="checkbox" data-l="trafego" checked> Malha federal SNV 202607A + VMDa DNIT</label>
+  <label><input type="checkbox" data-l="ferro" checked> Ferrovias (FNS/EFC)</label>
+  <label><input type="checkbox" data-l="term" checked> Terminais e portos</label>
+  <label><input type="checkbox" data-l="est" checked> Estações ferroviárias (ANTT)</label>
+  <label><input type="checkbox" data-l="ti"> Terras Indígenas (FUNAI)</label>
+  <label><input type="checkbox" data-l="uc"> Unidades de Conservação</label>
+  <label><input type="checkbox" data-l="mun"> Produção municipal (IBGE)</label>
+  <label title="Empreendimentos rodoviários do PNL 2050 (eixo nº 3) sobre os trechos do corredor"><input type="checkbox" data-l="pnl"> Empreendimentos PNL 2050</label>
+  <label title="Realça e enquadra o eixo da BR-158"><input type="checkbox" data-sel="br158"> BR-158</label>
+  <label title="Realça e enquadra FNS e EFC"><input type="checkbox" data-sel="ferro"> Ferrovia</label>
+  <label title="Realça e enquadra terminais e portos"><input type="checkbox" data-sel="portos"> Portos</label>
+  <label title="Arcos origem–destino por sub-região e diagrama de Sankey. Com esta camada ativa, clique num município para ver só os fluxos dele."><input type="checkbox" data-sel="od"> Fluxos O/D (arcos + Sankey)</label>
+
+
+</aside>
+<div id="map"></div>
+<div id="veu" aria-hidden="true"></div>
+<button id="toggleCtrl" type="button" aria-controls="ctrl" aria-expanded="true" title="Recolher filtros">
+  <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M6.8 1.5L3.2 5l3.6 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<aside id="info" aria-label="Detalhes do trecho">
+  <div class="topo-det"><h1 id="tituloDet">Detalhes do trecho</h1><button class="fechar-det" type="button" title="Fechar" aria-label="Fechar detalhes">×</button></div>
+  <div id="det"></div>
+</aside>
+</div>
+<template id="tplLeg">
+<aside id="buscaPop" class="pop-leg pop-busca" role="dialog" aria-label="Buscar UF ou município" hidden>
+  <div class="pop-topo"><span>Buscar</span><button type="button" class="pop-fechar" aria-label="Fechar busca">×</button></div>
+  <div class="busca-geo" role="search">
+    <label for="buscaGeo" class="busca-rot">Buscar UF ou município</label>
+    <div class="busca-campo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="buscaGeo" type="search" placeholder="Ex.: Querência, Tocantins ou PA" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="buscaRes" aria-autocomplete="list" aria-describedby="buscaDica">
+    </div>
+    <ul id="buscaRes" role="listbox" aria-label="Resultados da busca" hidden></ul>
+    <p id="buscaDica" class="busca-dica">Digite 2 letras ou mais · ↑ ↓ para escolher · Enter para ir ao local</p>
+  </div>
+</aside>
+<aside id="legPop" class="pop-leg" role="dialog" aria-label="Legenda" hidden>
+  <div class="pop-topo"><span>Legenda</span><button type="button" class="pop-fechar" aria-label="Fechar legenda">×</button></div>
+  <div id="legenda">
+  <div><span class="sw" style="border-color:var(--road)"></span>Fluxo rodoviário modelado</div>
+  <div><span class="sw" style="border-color:var(--rail)"></span>Fluxo ferroviário <b>observado</b> (ANTT/SIADE)</div>
+  <div><span class="sw" style="border-color:var(--muted);border-top-style:dashed"></span>Não pavimentada ou em obras (SNV 202607A)</div>
+  <div><span class="sw" style="border-color:var(--muted);border-top-style:dotted"></span>Planejada (SNV 202607A)</div>
+  <div id="legVmd"></div>
+  <div><span class="box" style="border-color:var(--ti)"></span>Terra Indígena</div>
+  <div><span class="box" style="border-color:var(--uc)"></span>Unidade de Conservação</div>
+  <div><span class="sw" style="border-color:#aeb5bf;border-top-width:2px"></span>Limite estadual (IBGE)</div>
+  <div><span class="pnl-tag pnl-leg">1184-PNL</span>Empreendimento do PNL 2050 (nº do plano)</div>
+  </div>
+</aside>
+</template>
+<script>
+const $=s=>document.querySelector(s);
+const fmt=n=>n==null||n===''?'—':Number(n).toLocaleString('pt-BR',{maximumFractionDigits:0});
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const CEN=['C0 — Situação atual','C1 — BR-158/MT pavimentada + contorno TI','C2 — C1 + PA-287/travessia/TO-335 + FNS','C3 — C2 + redistribuição multimodal'];
+const NOME_CEN={0:'Atual',1:'C1',2:'Rodoferroviário',3:'C3'}, nomeCen=c=>NOME_CEN[c];
+const st={cen:0,prod:'total',modal:'todos',ano:'2025',anoFerro:'2025',modo:'central'};
+/* Modo Central: eixo BR-158 (MT/PA) → PA-287 → travessia do Araguaia → TO-335 → FNS → EFC */
+const corrRod=p=>(p.rodovia==='158'&&(p.uf==='MT'||p.uf==='PA'))||(p.rodovia==='287'&&p.uf==='PA')||(p.rodovia==='335'&&p.uf==='TO')||p.rodovia==='PA-447/TO-336';
+const corrFer=p=>p.ferrovia==='FNS'||p.ferrovia==='EFC';
+/* Ligação Redenção → Palmeirante: PA-287 a leste de Redenção + travessia do Araguaia + TO-335 (cor escura no modo Central) */
+const ligacaoRP=f=>{const p=f.properties; if(p.rodovia==='PA-447/TO-336'||(p.rodovia==='335'&&p.uf==='TO')) return true;
+  if(p.rodovia==='287'&&p.uf==='PA'){const c=f.geometry.coordinates;return Math.min(...c.map(x=>x[0]))>-50.1} return false};
+const esmaece=(ok,op)=>st.modo==='central'&&!ok?op*0.14:op;
+const VMD_CL=[[0,'#d9e6d3'],[1000,'#a6c98f'],[2500,'#e0b84c'],[5000,'#d9722b'],[10000,'#a31d1d']];
+const vmdCor=v=>{let c='#bbb';VMD_CL.forEach(([t,k])=>{if(v!=null&&v>=t)c=k});return c};
+const map=L.map('map',{preferCanvas:true,zoomControl:true}).setView([-9.3,-50.2],6);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{attribution:'Base: Esri, HERE, Garmin, © OpenStreetMap',maxZoom:13}).addTo(map);
+/* Segundo plano fixo: limites estaduais (IBGE) abaixo de todas as camadas; rótulos de UF e municípios acima, sem clique */
+map.createPane('ufs');map.getPane('ufs').style.zIndex=250;map.getPane('ufs').style.pointerEvents='none';
+map.createPane('rotulos');map.getPane('rotulos').style.zIndex=450;map.getPane('rotulos').style.pointerEvents='none';
+const RENDER_UF=L.canvas({pane:'ufs'});
+
+/* ---- Barra de ferramentas (canto superior direito): Filtros · Buscar · Limpar ---- */
+const ICON={
+  filtro:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.2 7.4V18l-3.6 1.8v-7.4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>',
+  busca:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',
+  legenda:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 4.5h12.8a2.1 2.1 0 0 1 2.1 2.1v7.8a2.1 2.1 0 0 1-2.1 2.1h-3.5L12 19.8l-2.9-3.3H5.6a2.1 2.1 0 0 1-2.1-2.1V6.6a2.1 2.1 0 0 1 2.1-2.1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="8.3" cy="10.5" r="1.35" fill="currentColor"/><circle cx="12" cy="10.5" r="1.35" fill="currentColor"/><circle cx="15.7" cy="10.5" r="1.35" fill="currentColor"/></svg>',
+  lixeira:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.5 7l.9 12.2h9.2L17.5 7M10.2 10.5v5.6M13.8 10.5v5.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+const barra=L.control({position:'topright'});
+barra.onAdd=()=>{const d=L.DomUtil.create('div','barra-ferr');
+  d.innerHTML=`<button type="button" id="btFiltros" data-tip="Filtros" aria-label="Abrir ou fechar filtros" aria-pressed="true">${ICON.filtro}</button>
+  <button type="button" id="btBusca" data-tip="Buscar UF ou município" aria-label="Buscar UF ou município" aria-pressed="false" aria-controls="buscaPop">${ICON.busca}</button>
+  <button type="button" id="btLegenda" data-tip="Legenda" aria-label="Mostrar legenda" aria-pressed="false" aria-controls="legPop">${ICON.legenda}</button>
+  <button type="button" id="btLimpar" data-tip="Limpar filtros" aria-label="Limpar todos os filtros do mapa">${ICON.lixeira}</button>`;
+  d.appendChild($('#tplLeg').content.cloneNode(true));
+  L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d); return d};
+barra.addTo(map);
+const POPS={busca:['#buscaPop','#btBusca'],legenda:['#legPop','#btLegenda']};
+function abrePop(k,abrir){ // pop-ups da barra (busca na lupa, legenda no balão), ancorados ao lado do botão; um por vez
+  const [ps,bs]=POPS[k], pop=$(ps), bt=$(bs); abrir=abrir??pop.hidden;
+  if(abrir) Object.keys(POPS).filter(o=>o!==k).forEach(o=>abrePop(o,false));
+  pop.hidden=!abrir; bt.setAttribute('aria-pressed',String(abrir));
+  if(abrir){pop.style.top=bt.offsetTop+'px'; pop.style.maxHeight=(map.getSize().y-bt.offsetTop-24)+'px'}
+}
+const legenda=abrir=>abrePop('legenda',abrir);
+const G={}, L_={};
+const files=['rede_rodoviaria','rede_ferroviaria','terminais_portos','terras_indigenas','unidades_conservacao','municipios_area_estudo','linhas_desejo_od','trafego_snv_dnit','estacoes_ferroviarias','zonas_producao','ufs','pnl2050_empreendimentos'];
+Promise.all([...files.map(f=>fetch('data/'+f+'.geojson').then(r=>r.json()).then(j=>G[f]=j)),
+  fetch('data/od_agregado.json').then(r=>r.json()).then(j=>G.od=j),
+  fetch('data/municipios_rotulos.json').then(r=>r.json()).then(j=>G.munRot=j)]).then(init).catch(e=>{
+  $('#det').innerHTML='<p>Não foi possível carregar os dados ('+e+'). Sirva a pasta <code>webgis/</code> por HTTP: <code>python3 -m http.server</code>.</p>';
+});
+
+function active(p){return st.cen>=(p.cenario_min??0)&&st.cen<=(p.cenario_max??99)}
+const PRODS=new Set(['soja','milho']), MODAIS=new Set(['rodo','ferro']);
+const somaProd=fn=>[...PRODS].reduce((a,k)=>a+(fn(k)||0),0);
+const rotProd=()=>PRODS.size===2?'soja + milho':PRODS.size?[...PRODS][0]:'nenhum produto';
+function load(p){const s=st.cen;return somaProd(k=>p[k+'_c'+s+'_t'])}
+function obs(p,a){a=a||st.anoFerro;return somaProd(k=>p[`obs_${a}_${k}_t`])}
+let MAXL=1;
+function init(){
+  MAXL=Math.max(...G.rede_rodoviaria.features.map(f=>Math.max(f.properties.carga_c0_t,f.properties.carga_c3_t)),
+                ...G.rede_ferroviaria.features.map(f=>Math.max(f.properties.obs_2024_t||0,f.properties.obs_2025_t||0)));
+  $('#legVmd').innerHTML='<b>VMDa — veíc./dia (DNIT)</b><ul>'+VMD_CL.map(([t,c],i)=>`<li><span style="background:${c}"></span>${t.toLocaleString('pt-BR')}${i<VMD_CL.length-1?' – '+VMD_CL[i+1][0].toLocaleString('pt-BR'):' ou mais'}</li>`).join('')+'</ul>';
+  fundoUF(); camadaPNL(); bind(); setModo('central',true,true);   // abre no modo Central, enquadrado no corredor
+}
+/* ---- Empreendimentos do PNL 2050 (eixo rodoviário nº 3): retângulo "nº-PNL" sobre o trecho ---- */
+const PNL_LADO={1194:' esq',1195:' dir'};   // 1194 e 1195 ficam próximos: rótulos para lados opostos
+function camadaPNL(){
+  const g=L.layerGroup();
+  G.pnl2050_empreendimentos.features.forEach(f=>{const p=f.properties;
+    const linha=L.geoJSON(f,{interactive:false,style:{color:'#5b2a86',weight:7,opacity:.35,lineCap:'round'}});
+    const m=L.marker([p.rotulo[1],p.rotulo[0]],{riseOnHover:true,keyboard:true,title:`${p.id_pnl}-PNL`,alt:`Empreendimento ${p.id_pnl} do PNL 2050`,
+      icon:L.divIcon({className:'',html:`<span class="pnl-tag${PNL_LADO[p.id_pnl]||''}">${p.id_pnl}-PNL</span>`,iconSize:null})});
+    m.on('mouseover',()=>linha.addTo(map)); m.on('mouseout',()=>{if(!m.isPopupOpen())map.removeLayer(linha)});
+    m.bindPopup(`<div class="pp"><span class="pp-modo rodo" style="background:#efe6f7;color:#5b2a86">PNL 2050 · ${p.id_pnl}</span>
+      <h4>${p.empreendimento}</h4><div class="pp-sub">${p.jurisdicao} · ${p.tipo_intervencao}</div>
+      <dl><dt>Extensão no mapa</dt><dd>${dec(p.extensao_km)} km <small>(trechos associados)</small></dd></dl>
+      <div class="pp-od"><b>Trechos associados</b>${p.correspondencia}<br><small>Associação feita pelos pontos extremos citados no PNL (estimativa); o plano não informa códigos SNV.</small></div></div>`,
+      {className:'resumo',maxWidth:320,minWidth:300});
+    m.on('popupopen',()=>linha.addTo(map)); m.on('popupclose',()=>map.removeLayer(linha));
+    g.addLayer(m)});
+  L_.pnl=g;
+}
+/* ---- Limites estaduais e rótulos de municípios (IBGE) — segundo plano fixo, sem controle no painel ---- */
+const ROT_MIN=[[6,150000],[7,50000],[8,15000],[9,5000],[10,0]];   // zoom → população mínima (Censo 2022) para rotular
+let ROT_ON=new Map(), BUSCA_COD=null;
+function fundoUF(){
+  L.geoJSON(G.ufs,{pane:'ufs',renderer:RENDER_UF,interactive:false,style:{color:'#aeb5bf',weight:1.3,opacity:.9,fill:false}}).addTo(map);
+  G.ufs.features.forEach(f=>{const p=f.properties;
+    L.marker([p.rotulo[1],p.rotulo[0]],{pane:'rotulos',interactive:false,keyboard:false,
+      icon:L.divIcon({className:'',html:`<span class="rot-uf">${p.sigla}</span>`,iconSize:null})}).addTo(map)});
+  map.on('zoomend moveend',rotulosMun); rotulosMun();
+}
+function rotulosMun(){
+  const z=map.getZoom(), lim=(ROT_MIN.filter(([zz])=>z>=zz).pop()||[0,Infinity])[1];
+  const b=map.getBounds().pad(.05), ocup=[], quer=new Set();
+  if(lim!==Infinity){
+    for(const r of G.munRot.municipios){            // já ordenado por população (maior primeiro)
+      if(r[5]<lim&&r[0]!==BUSCA_COD) continue;
+      const ll=L.latLng(r[4],r[3]); if(!b.contains(ll)) continue;
+      const pt=map.latLngToContainerPoint(ll), w=r[1].length*6.4+10, h=15;
+      const box=[pt.x-w/2,pt.y-h/2,pt.x+w/2,pt.y+h/2];
+      if(r[0]!==BUSCA_COD&&ocup.some(o=>box[0]<o[2]&&box[2]>o[0]&&box[1]<o[3]&&box[3]>o[1])) continue;
+      ocup.push(box); quer.add(r[0]);
+      if(!ROT_ON.has(r[0])){
+        const g=r[0]===BUSCA_COD?'achado':r[5]>=100000?'g1':r[5]>=15000?'g2':'g3';
+        ROT_ON.set(r[0],L.marker(ll,{pane:'rotulos',interactive:false,keyboard:false,
+          icon:L.divIcon({className:'',html:`<span class="rot-mun ${g}">${r[1]}</span>`,iconSize:null,iconAnchor:[0,0]})}).addTo(map));
+      }
+    }
+  }
+  for(const [c,m] of ROT_ON) if(!quer.has(c)){map.removeLayer(m);ROT_ON.delete(c)}
+}
+/* ---- Busca de UF e município (no pop-up de busca e legenda) ---- */
+const semAc=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+let BUSCA_IDX=null, BUSCA_SEL=-1, BUSCA_HL=null;
+function buscaIndice(){
+  if(BUSCA_IDX) return BUSCA_IDX;
+  BUSCA_IDX=[...G.ufs.features.map(f=>({tipo:'UF',nome:f.properties.nome,sub:f.properties.sigla,chave:semAc(f.properties.nome+' '+f.properties.sigla),f})),
+             ...G.munRot.municipios.map(r=>({tipo:'Município',nome:r[1],sub:r[2],chave:semAc(r[1]),r}))];
+  return BUSCA_IDX;
+}
+function buscar(q){
+  const ul=$('#buscaRes'), inp=$('#buscaGeo'); q=semAc(q.trim()); BUSCA_SEL=-1;
+  if(q.length<2){ul.hidden=true;inp.setAttribute('aria-expanded','false');return}
+  const sig=q.length===2?q:null, res=[];
+  for(const it of buscaIndice()){
+    let sc=-1;
+    if(it.tipo==='UF'&&sig&&semAc(it.sub)===sig) sc=0;
+    else if(it.chave.startsWith(q)) sc=it.tipo==='UF'?1:2;
+    else if(it.chave.includes(' '+q)) sc=3; else if(it.chave.includes(q)) sc=4;
+    if(sc>=0) res.push([sc,-(it.r?it.r[5]:1e9),it]);
+  }
+  res.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  const top=res.slice(0,8).map(x=>x[2]);
+  ul.innerHTML=top.length?top.map((it,i)=>`<li role="option" id="bres${i}" aria-selected="false" data-i="${i}"><span><b>${it.nome}</b>${it.tipo==='Município'?' — '+it.sub:''}</span><small>${it.tipo}</small></li>`).join('')
+    :'<li class="vazio" role="option" aria-disabled="true">Nenhuma UF ou município encontrado</li>';
+  ul._itens=top; ul.hidden=false; inp.setAttribute('aria-expanded','true');
+}
+function buscaMarca(i){
+  const ul=$('#buscaRes'), lis=[...ul.querySelectorAll('li[data-i]')]; if(!lis.length) return;
+  BUSCA_SEL=(i+lis.length)%lis.length;
+  lis.forEach((li,k)=>li.setAttribute('aria-selected',String(k===BUSCA_SEL)));
+  lis[BUSCA_SEL].scrollIntoView({block:'nearest'}); $('#buscaGeo').setAttribute('aria-activedescendant','bres'+BUSCA_SEL);
+}
+function buscaVai(it){
+  if(!it) return;
+  const ul=$('#buscaRes'); ul.hidden=true; $('#buscaGeo').setAttribute('aria-expanded','false');
+  $('#buscaGeo').value=it.tipo==='UF'?it.nome:`${it.nome} — ${it.sub}`;
+  buscaLimpa(false);
+  if(it.tipo==='UF'){
+    const bb=it.f.properties.bbox;
+    BUSCA_HL=L.geoJSON(it.f,{pane:'ufs',renderer:RENDER_UF,interactive:false,style:{color:'#0e5a66',weight:2.5,opacity:.85,fill:true,fillColor:'#0e5a66',fillOpacity:.04}}).addTo(map);
+    map.flyToBounds([[bb[1],bb[0]],[bb[3],bb[2]]],{padding:[30,30],duration:.8});
+  }else{
+    const r=it.r; BUSCA_COD=r[0];
+    const old=ROT_ON.get(r[0]); if(old){map.removeLayer(old);ROT_ON.delete(r[0])}
+    BUSCA_HL=L.marker([r[4],r[3]],{pane:'rotulos',interactive:false,keyboard:false,icon:L.divIcon({className:'',html:'<div class="pulso-busca"></div>',iconSize:[18,18]})}).addTo(map);
+    map.flyTo([r[4],r[3]],Math.max(map.getZoom(),10),{duration:.8});
+  }
+}
+function buscaLimpa(tudo=true){
+  if(BUSCA_HL){map.removeLayer(BUSCA_HL);BUSCA_HL=null}
+  if(BUSCA_COD){const m=ROT_ON.get(BUSCA_COD); if(m){map.removeLayer(m);ROT_ON.delete(BUSCA_COD)} BUSCA_COD=null; rotulosMun()}
+  if(tudo){$('#buscaGeo').value='';$('#buscaRes').hidden=true}
+}
+function build(){
+  Object.values(L_).forEach(l=>map.removeLayer(l));
+  const road=css('--road'), rail=css('--rail'), mut=css('--muted');
+  // municípios
+  const vMun=p=>somaProd(k=>p[k+'_'+st.ano]);
+  const vals=G.municipios_area_estudo.features.map(f=>vMun(f.properties));
+  const vmax=Math.max(...vals,1);
+  L_.mun=L.geoJSON(G.municipios_area_estudo,{style:f=>{const p=f.properties;const v=vMun(p);
+      return {weight:.6,color:mut,fillColor:css('--accent'),fillOpacity:.05+.45*Math.sqrt(v/vmax)}},
+    onEachFeature:(f,l)=>{const p=f.properties;l.on('click',()=>selecionaZona(p.cod_ibge));l.bindTooltip(`<b>${p.municipio}/${p.uf}</b><br>Soja ${st.ano}: ${fmt(p['soja_'+st.ano])} t<br>Milho ${st.ano}: ${fmt(p['milho_'+st.ano])} t<br>Bovinos 2025: ${fmt(p.bovinos_cab)} cab.<br><i>IBGE/PAM e PPM — DADO OFICIAL</i>`,{sticky:true})}});
+  L_.ti=L.geoJSON(G.terras_indigenas,{style:{color:css('--ti'),weight:1.5,fillOpacity:.12,fillColor:css('--ti')},
+    onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip(`<b>TI ${p.nome}</b> (${p.etnia})<br>${p.fase} · ${p.modalidade}<br>${fmt(p.area_ha)} ha · ${p.municipios}<br><i>FUNAI</i>`,{sticky:true})}});
+  L_.uc=L.geoJSON(G.unidades_conservacao,{style:{color:css('--uc'),weight:1,dashArray:'3',fillOpacity:.08,fillColor:css('--uc')},
+    onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip(`<b>${p.nome}</b><br>${p.categoria} · ${p.grupo}<br><i>ICMBio</i>`,{sticky:true})}});
+  L_.base=L.geoJSON(G.rede_rodoviaria,{filter:f=>active(f.properties),style:f=>{const c=corrRod(f.properties),cen=st.modo==='central',rp=cen&&ligacaoRP(f);return {color:rp?'#0b2a30':mut,weight:rp?3.2:(cen&&c?2.4:(f.properties.rodovia==='158'?2.2:1)),opacity:esmaece(c,.7),dashArray:f.properties.pavimentada?null:'4 3'}},
+    onEachFeature:(f,l)=>l.on('click',e=>resumo(f.properties,'rodo',f,e.latlng))});
+  const w=v=>1.5+16*Math.sqrt(v/MAXL);
+  L_.fluxo=L.layerGroup(); L_.setas=L.layerGroup();
+  if(MODAIS.has('rodo')) G.rede_rodoviaria.features.forEach(f=>{const p=f.properties;const v=load(p);if(!active(p)||v<20000)return;
+    const lay=L.geoJSON(f,{style:{color:road,weight:w(v),opacity:esmaece(corrRod(p),.85),lineCap:'butt'}});lay.on('click',e=>resumo(p,'rodo',f,e.latlng));
+    lay.bindTooltip(`${nomeRod(p)}/${p.uf}: ${fmt(v)} t/ano`,{sticky:true});L_.fluxo.addLayer(lay);if(v>400000&&p.extensao_km>15&&(st.modo!=='central'||corrRod(p)))arrow(f,p,v);});
+  if(MODAIS.has('ferro')) G.rede_ferroviaria.features.forEach(f=>{const p=f.properties;const v=obs(p);if(v<20000)return;
+    const lay=L.geoJSON(f,{style:{color:rail,weight:w(v),opacity:esmaece(corrFer(p),.85)}});lay.on('click',e=>resumo(p,'ferro',f,e.latlng));
+    lay.bindTooltip(`${p.ferrovia} ${p.linha}: ${fmt(v)} t (${st.anoFerro}, observado ANTT)`,{sticky:true});L_.fluxo.addLayer(lay);if(p.extensao_km>30)arrow(f,p,v,p['obs_sentido_'+st.anoFerro]);});
+  L_.trafego=L.geoJSON(G.trafego_snv_dnit,{style:f=>{const p=f.properties;const pla=p.superficie==='PLA'&&!p.estadual_coincidente;
+      const np=['N_PAV','LEN','IMP','EOP','EOI'].includes(p.superficie)||['EOP','EOI'].includes(p.obra);
+      const c=(p.br==='BR-158'&&(p.uf==='MT'||p.uf==='PA'));return {color:vmdCor(p.vmda_total),weight:p.vmda_total==null?2:3.5,opacity:esmaece(c,pla?.6:.95),dashArray:pla?'1 5':(np?'5 4':null),lineCap:pla?'round':null}},
+    onEachFeature:(f,l)=>{const p=f.properties;l.on('click',e=>showSNV(p,f,e.latlng));l.bindTooltip(`<b>${p.br}/${p.uf}</b> ${p.codigo_snv}<br>${p.local_inicio} → ${p.local_fim}<br>VMDa: ${p.vmda_total==null?'sem dado na fonte':fmt(p.vmda_total)+' (cresc. '+fmt(p.vmda_crescente)+' · decr. '+fmt(p.vmda_decrescente)+')'}<br>Situação (SNV 202607A): ${supDesc(p)}<br><i>Malha: DNIT SNV 202607A · VMDa: PNCT 2023</i>`,{sticky:true})}});
+  L_.est=L.geoJSON(G.estacoes_ferroviarias,{pointToLayer:(f,ll)=>{const v=f.properties['saida_'+st.anoFerro+'_t']||0;return L.circleMarker(ll,{radius:4+Math.sqrt(v/1e5),color:css('--ink'),weight:1,fillColor:rail,fillOpacity:.75})},
+    onEachFeature:(f,l)=>{const p=f.properties;const yrs=['2023','2024','2025'];
+      l.bindPopup(`<b>Estação ${p.nome}</b>${p.km_oficial!=null?' · km '+p.km_oficial+' (ANTT)':''}<br><table>${yrs.map(a=>row(a,`saída ${fmt(p['saida_'+a+'_t'])} t · entrada ${fmt(p['entrada_'+a+'_t'])} t`)).join('')}</table>
+      ${p['saida_soja_'+st.anoFerro]!=null?'':''}Soja ${st.anoFerro}: ${fmt(p['saida_soja_'+st.anoFerro+'_t'])} t · milho: ${fmt(p['saida_milho_'+st.anoFerro+'_t'])} t · fertilizantes recebidos: ${fmt(p['entrada_fertilizantes_'+st.anoFerro+'_t'])} t<br><i>ANTT/SIADE — DADO OBSERVADO. Localização: ${p.metodo_localizacao}</i>`)}});
+  L_.ferro=L.geoJSON(G.rede_ferroviaria,{style:f=>({color:rail,weight:2,opacity:esmaece(corrFer(f.properties),.6),dashArray:'6 3'}),onEachFeature:(f,l)=>l.on('click',e=>resumo(f.properties,'ferro',f,e.latlng))});
+  L_.term=L.geoJSON(G.terminais_portos,{pointToLayer:(f,ll)=>L.circleMarker(ll,{radius:f.properties.tipo.includes('Porto')?8:6,color:css('--ink'),weight:1.5,fillColor:f.properties.tipo.includes('Porto')?rail:css('--accent'),fillOpacity:.9}),
+    onEachFeature:(f,l)=>{const p=f.properties;l.bindPopup(`<b>${p.nome}</b><br>${p.tipo}${p.operador?' · '+p.operador:''}<br>Localização: ${p.precisao}${p.dist_ferro_itaqui_km?'<br>Ferrovia até Itaqui: '+fmt(p.dist_ferro_itaqui_km)+' km':''}${p.carga_modelada_c0_t!=null?`<br>Carga modelada da área: Atual ${fmt(p.carga_modelada_c0_t)} t · Rodoferroviário ${fmt(p.carga_modelada_c2_t)} t`:''}${p.dados?'<br><i>'+p.dados+'</i>':''}`)}});
+  L_.od=buildOD();
+  document.querySelectorAll('[data-l]').forEach(c=>{if(c.checked&&L_[c.dataset.l])L_[c.dataset.l].addTo(map)});
+  if(SEL.has('od')) L_.od.addTo(map);
+  renderSel(); renderSankey(); realce(); ordenar();
+}
+function arrow(f,p,v,sent){
+  const c=f.geometry.coordinates; if(!c||c.length<2) return;
+  const i=Math.floor((c.length-1)/2), a=c[i], b=c[i+1];
+  let ang=Math.atan2(b[0]-a[0],b[1]-a[1])*180/Math.PI; if(((sent!==undefined?sent:p['sentido_c'+st.cen])||1)<0) ang+=180;
+  const m=[(a[1]+b[1])/2,(a[0]+b[0])/2];
+  L_.setas.addLayer(L.marker(m,{interactive:false,icon:L.divIcon({className:'',iconSize:[14,14],html:`<div class="arrow" style="transform:rotate(${ang-90}deg)">➤</div>`})}));
+}
+function row(k,v){return `<tr><td>${k}</td><td>${v}</td></tr>`}
+const dec=v=>v==null?'—':Number(v).toLocaleString('pt-BR',{maximumFractionDigits:2});
+let SELF=null, L_hl=null;   // trecho selecionado (feature) e seu realce no mapa
+function realce(){
+  if(L_hl){map.removeLayer(L_hl);L_hl=null}
+  if(!SELF) return;
+  L_hl=L.featureGroup([
+    L.geoJSON(SELF,{interactive:false,style:{color:'#ffffff',weight:14,opacity:.95,lineCap:'round',lineJoin:'round'}}),
+    L.geoJSON(SELF,{interactive:false,style:{color:'#ffcd07',weight:8,opacity:1,lineCap:'round',lineJoin:'round'}}),
+    L.geoJSON(SELF,{interactive:false,style:{color:'#0b2a30',weight:2,opacity:.9,dashArray:'1 6',lineCap:'round'}})]).addTo(map);
+}
+function abrePainel(titulo){$('#tituloDet').textContent=titulo||'Detalhes do trecho';$('#app').classList.add('detalhe');$('#info').scrollTop=0;setTimeout(()=>$('#info .fechar-det').focus({preventScroll:true}),320)}
+function fechaPainel(){ULTIMO_DET=null;SELF=null;realce();$('#app').classList.remove('detalhe');map.closePopup();setTimeout(()=>{if(!$('#app').classList.contains('detalhe'))$('#det').innerHTML=''},320)}
+function bar(v,max,cor){const w=max?Math.max(2,100*v/max):0;return `<span class="pbar"><i style="width:${w}%;background:${cor}"></i></span>`}
+const SECOES_ABERTAS=new Set(); let ULTIMO_DET=null;
+function show(p,modo,f){
+  if(f){SELF=f;realce()}
+  const s=st.cen, crit=[], rodo=modo==='rodo';
+  const snv=rodo&&p.codigo_snv?(G.trafego_snv_dnit.features.find(x=>x.properties.codigo_snv===p.codigo_snv)||{}).properties:null;
+  if(rodo){
+    if(p.crit_pavimento) crit.push('Trecho não pavimentado (SNV 202607A / rede de simulação)');
+    if(p.crit_travessia) crit.push('Travessia fluvial (balsa/ponte a confirmar)');
+    if(p.crit_velocidade>0.3) crit.push(`Velocidade de projeto baixa (${p.velocidade_kmh} km/h)`);
+    if(p.crit_carga_c0>0.5) crit.push('Alta concentração de carga modelada');
+    if(p.caminhoes_dia_pico_c0 && p.vmda_dnit && 2*p.caminhoes_dia_pico_c0>p.vmda_dnit) crit.push('Pico de safra modelado supera o VMDa anual — risco de saturação sazonal');
+  }
+  const opp=[];
+  if(rodo&&p.ti_intersecta&&p.cenario_max<9) opp.push('Traçado substituído pelo contorno no C1+; definir com a comunidade Xavante e a FUNAI o uso futuro do leito antigo (acesso local, desativação, recuperação)');
+  else if(rodo&&!p.pavimentada) opp.push('Pavimentação/restauração (ver C1/C2)');
+  if(rodo&&(p['carga_c2_t']||0)>(p['carga_c0_t']||0)*1.2) opp.push('Ganha carga no cenário Rodoferroviário — eixo de integração com a FNS');
+  if(!rodo){opp.push('Captura de carga do Araguaia mato-grossense/paraense via Palmeirante');
+    if(p.cap_ociosa_trens_dia!=null&&p.cap_ociosa_trens_dia<2) crit.push(`Capacidade ociosa baixa: ${p.cap_ociosa_trens_dia} trens/dia por sentido (ANTT 2025)`);}
+  const ti=p.ti_intersecta?`<b class="alerta">Atravessa a TI ${p.ti_intersecta}</b>`:(p.ti_ate_10km?`A menos de ~10 km: TI ${p.ti_ate_10km}`:'Sem TI a menos de ~10 km');
+  const uc=p.uc_intersecta?`<br>UC: ${p.uc_intersecta}`:'';
+  const tag=(t,c)=>`<span class="tag${c?' '+c:''}">${t}</span>`;
+  const titulo=rodo?`${nomeRod(p)} <small>/ ${p.uf}</small>`:`${p.ferrovia} <small>· ${p.linha}</small>`;
+  const subt=rodo?(snv?`${snv.local_inicio} → ${snv.local_fim}`:(p.tipo==='Conector'?'Conector da rede de simulação':'Trecho sem correspondente no SNV federal')):(p.segmento_antt||p.operador);
+  const selos=rodo?[p.pavimentada?tag('Pavimentada','ok'):tag('Não pavimentada','alerta'),p.cenario_min>0?tag('Novo a partir de C'+p.cenario_min):'',p.cenario_max<9?tag('Substituído após C'+p.cenario_max,'alerta'):'',p.codigo_snv?tag('SNV '+p.codigo_snv):'']
+    :[tag('Bitola '+(p.bitola||'—')),p.cap_uso_pct!=null?tag(`Uso ${dec(p.cap_uso_pct)}% da capacidade`,p.cap_uso_pct>70?'alerta':'ok'):''];
+  const k1=rodo?{r:'VMDa (DNIT)',v:p.vmda_dnit==null?'—':fmt(p.vmda_dnit),u:'veíc./dia'}:{r:`Observado ${st.anoFerro}`,v:fmt((p['obs_'+st.anoFerro+'_t']||0)/1e6*100/100),u:'t úteis'};
+  if(!rodo) k1.v=((p['obs_'+st.anoFerro+'_t']||0)/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2}), k1.u='Mt (ANTT)';
+  const k2={r:`Carga modelada ${nomeCen(s)}`,v:((p['carga_c'+s+'_t']||0)/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2}),u:'Mt/ano'};
+  const k3=rodo?{r:'Criticidade',v:p.criticidade!=null?p.criticidade.toLocaleString('pt-BR'):'—',u:'índice 0–1'}:{r:'Capacidade ociosa',v:p.cap_ociosa_trens_dia!=null?p.cap_ociosa_trens_dia.toLocaleString('pt-BR'):'—',u:'trens/dia/sentido'};
+  const cmax=Math.max(...[0,2].map(k=>p['carga_c'+k+'_t']||0));
+  const obsMax=Math.max(...['2023','2024','2025'].map(a=>p['obs_'+a+'_t']||0));
+  $('#det').innerHTML=`
+  <div class="cab">
+    <div class="modo ${rodo?'rodo':'ferro'}">${rodo?'Trecho rodoviário':'Trecho ferroviário'}</div>
+    <div class="tit">${titulo}</div>
+    <div class="subt">${subt||''}</div>
+    <div class="selos">${selos.join('')}</div>
+    <button class="centrar" type="button">Centralizar no mapa</button>
+  </div>
+  <div class="kpis3">${[k1,k2,k3].map(k=>`<div><span>${k.r}</span><b>${k.v}</b><small>${k.u}</small></div>`).join('')}</div>
+  <details><summary>Trecho</summary>
+    <div class="item"><b>1 · Identificação</b>${rodo?`${nomeRod(p)} / ${p.uf} · ${p.tipo}`:`${p.ferrovia} — ${p.linha} (${p.uf})`} ${tag(p.id)}</div>
+    <div class="item"><b>2 · Extensão</b>${fmt(p.extensao_km)} km${snv?` · SNV km ${dec(snv.km_inicio)}–${dec(snv.km_fim)}`:''}${p.km_oficial_aprox!=null?` · km ${dec(p.km_oficial_aprox)} da FNS (ANTT)`:''}</div>
+    <div class="item"><b>3 · Situação</b>${rodo?`${p.pavimentada?'Pavimentada':'Não pavimentada'} · ${p.velocidade_kmh} km/h · ${p.classif_superficie||'—'}${snv?' · jurisdição '+(snv.jurisdicao||'—'):''}`:`Bitola ${p.bitola} · ${p.operador}${p.segmento_antt?`<br>Trecho ANTT ${p.segmento_antt}: instalada ${dec(p.cap_instalada_trens_dia)} · utilizada ${dec(p.cap_vinculada_trens_dia)} · ociosa <b>${dec(p.cap_ociosa_trens_dia)}</b> trens/dia por sentido ${tag('ANTT DR 2025')}`:''}`}</div>
+  </details>
+  <details><summary>Tráfego e carga</summary>
+    <div class="item"><b>4 · Tráfego</b>${rodo?`VMDa ${p.vmda_dnit==null?'sem dado na fonte':fmt(p.vmda_dnit)+' veíc./dia'}${p.vmda_crescente!=null?`<div class="sent"><span>Crescente</span>${bar(p.vmda_crescente,p.vmda_dnit,'#0e5a66')}<em>${fmt(p.vmda_crescente)}</em><span>Decrescente</span>${bar(p.vmda_decrescente,p.vmda_dnit,'#4b9fab')}<em>${fmt(p.vmda_decrescente)}</em></div>`:''} ${tag('DNIT · PNCT 2023')}<br>Caminhões carregados no pico (modelo, ${nomeCen(s)}): <b>${fmt(p['caminhoes_dia_pico_c'+s])}</b>/dia ${tag('ESTIMATIVA','est')}`
+      :`Fluxo observado (todas as cargas) ${tag('ANTT/SIADE')}<div class="sent">${['2023','2024','2025'].map(a=>`<span>${a}</span>${bar(p['obs_'+a+'_t']||0,obsMax,a===st.anoFerro?'#1e40af':'#9bb3e0')}<em>${((p['obs_'+a+'_t']||0)/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})} Mt</em>`).join('')}</div>`}</div>
+    <div class="item"><b>5 · Cargas associadas</b>${!rodo?`Observado ${st.anoFerro}: soja ${fmt(p['obs_'+st.anoFerro+'_soja_t'])} · milho ${fmt(p['obs_'+st.anoFerro+'_milho_t'])} · fertilizantes ${fmt(p['obs_'+st.anoFerro+'_fertilizantes_t'])} · combustíveis ${fmt(p['obs_'+st.anoFerro+'_combustiveis_t'])} · celulose ${fmt(p['obs_'+st.anoFerro+'_celulose_t'])} t ${tag('ANTT')}<br>Carga modelada da área (${nomeCen(s)}): ${fmt(p['carga_c'+s+'_t'])} t/ano ${tag(s?'CENÁRIO':'ESTIMATIVA','est')}`:`${nomeCen(s)}: total ${fmt(p['carga_c'+s+'_t'])} t/ano · soja ${fmt(p['soja_c'+s+'_t'])} · milho ${fmt(p['milho_c'+s+'_t'])} ${tag(s?'CENÁRIO':'ESTIMATIVA','est')}`}</div>
+    <div class="item"><b>6 · Origem</b>${!rodo?(p['obs_pares_'+st.anoFerro]||'—')+' '+tag('ANTT — estação')+'<br><i>Modelo (municípios):</i> '+(p['origens_c'+s]||'—'):(p['origens_c'+s]||'—')}</div>
+    <div class="item"><b>7 · Destino</b>${p['destinos_c'+s]||'—'}</div>
+    <div class="item"><b>8 · Modal</b>${rodo?'Rodoviário':'Ferroviário'}</div>
+  </details>
+  <details><summary>Diagnóstico</summary>
+    <div class="item"><b>9 · Gargalos</b>${crit.length?'<ul>'+crit.map(c=>`<li>${c}</li>`).join('')+'</ul>':'Nenhum gargalo identificado pelos critérios do índice'}</div>
+    <div class="item"><b>10 · Interferências territoriais</b>${rodo?ti+uc:'Ver camada de TIs/UCs'}</div>
+    <div class="item"><b>11 · Oportunidades</b>${opp.length?'<ul>'+opp.map(c=>`<li>${c}</li>`).join('')+'</ul>':'—'}</div>
+  </details>
+  <details><summary>Cenários</summary>
+    <div class="item"><b>12 · Cenário Atual</b>${fmt(p.carga_c0_t)} t/ano</div>
+    <div class="item"><b>13 · Cenário futuro (Rodoferroviário — corredor integrado)</b><div class="sent cen">${[0,2].map(k=>`<span>${nomeCen(k)}</span>${bar(p['carga_c'+k+'_t']||0,cmax,k===s?'#0e5a66':'#b8c9e6')}<em>${((p['carga_c'+k+'_t']||0)/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})} Mt${k&&p.carga_c0_t?` (${((p['carga_c'+k+'_t']/p.carga_c0_t-1)*100).toFixed(0)}%)`:''}</em>`).join('')}</div></div>
+  </details>`;
+  // seções começam recolhidas; ao redesenhar o mesmo trecho (troca de cenário etc.), mantém as que o usuário abriu
+  if(ULTIMO_DET!==p.id){SECOES_ABERTAS.clear(); ULTIMO_DET=p.id}
+  document.querySelectorAll('#det details').forEach(d=>{const k=d.querySelector('summary').textContent;
+    d.open=SECOES_ABERTAS.has(k); d.addEventListener('toggle',()=>d.open?SECOES_ABERTAS.add(k):SECOES_ABERTAS.delete(k))});
+  $('#det .centrar').onclick=()=>{if(SELF) map.flyToBounds(L.geoJSON(SELF).getBounds().pad(1.2),{duration:.6,maxZoom:10})};
+  abrePainel(rodo?'Detalhes do trecho rodoviário':'Detalhes do trecho ferroviário');
+}
+/* Nome da rodovia: a rede de simulação guarda só o número. Federal = tem código SNV (ou é o contorno do DNIT); senão, estadual (sigla da UF). */
+function nomeRod(p){const c=p.rodovia; if(!c||c==='-') return 'Conector'; if(!/^\d+$/.test(c)) return c;
+  const fed=p.codigo_snv||String(p.id).startsWith('C1_LOTE'); return (fed?'BR-':(p.uf||'').split('/')[0]+'-')+c.replace(/^0+/,'').padStart(fed?3:3,'0')}
+function resumo(p,modo,f,ll){
+  SELF=f; realce();
+  const s=st.cen, rodo=modo==='rodo', C=nomeCen(s);
+  const snv=rodo&&p.codigo_snv?(G.trafego_snv_dnit.features.find(x=>x.properties.codigo_snv===p.codigo_snv)||{}).properties:null;
+  const mt=v=>((v||0)/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2});
+  const top=(txt,n)=>(txt||'').split('; ').filter(Boolean).slice(0,n).join('<br>')||'—';
+  const titulo=rodo?`${nomeRod(p)} <small>/ ${p.uf}</small>`:`${p.ferrovia} <small>· ${p.linha}</small>`;
+  const sub=rodo?(snv?`${snv.local_inicio} → ${snv.local_fim}`:''):(p.segmento_antt||'');
+  const linhas=rodo?[
+      ['Carga '+C,`${mt(p['carga_c'+s+'_t'])} Mt/ano <small>(modelo)</small>`],
+      ['Soja · milho',`${mt(p['soja_c'+s+'_t'])} · ${mt(p['milho_c'+s+'_t'])} Mt`],
+      ['VMDa (DNIT)',p.vmda_dnit==null?'sem dado':`${fmt(p.vmda_dnit)} veíc./dia`],
+      ['Sentidos',p.vmda_crescente!=null?`${fmt(p.vmda_crescente)} ↗ · ${fmt(p.vmda_decrescente)} ↙`:'—'],
+      ['Caminhões/dia (pico)',fmt(p['caminhoes_dia_pico_c'+s])],
+      ['Situação',`${p.pavimentada?'Pavimentada':'Não pavimentada'}${p.obra_snv?' · '+(SUP_TXT[p.obra_snv]||p.obra_snv).toLowerCase():''} · ${fmt(p.extensao_km)} km`]]
+    :[
+      [`Observado ${st.anoFerro}`,`${mt(p['obs_'+st.anoFerro+'_t'])} Mt <small>(ANTT)</small>`],
+      ['Soja · milho',`${mt(p['obs_'+st.anoFerro+'_soja_t'])} · ${mt(p['obs_'+st.anoFerro+'_milho_t'])} Mt`],
+      ['Carga modelada '+C,`${mt(p['carga_c'+s+'_t'])} Mt/ano`],
+      ['Capacidade ociosa',p.cap_ociosa_trens_dia!=null?`${dec(p.cap_ociosa_trens_dia)} trens/dia`:'—'],
+      ['Extensão',`${fmt(p.extensao_km)} km`]];
+  const orig=rodo?top(p['origens_c'+s],3):top(p['obs_pares_'+st.anoFerro],3);
+  const dest=top(p['destinos_c'+s],2);
+  const html=`<div class="pp"><span class="pp-modo ${rodo?'rodo':'ferro'}">${rodo?'Trecho rodoviário':'Trecho ferroviário'}</span>
+    <h4>${titulo}</h4>${sub?`<div class="pp-sub">${sub}</div>`:'<div class="pp-sub"></div>'}
+    <dl>${linhas.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+    <div class="pp-od"><b>${rodo?'Principais origens':'Principais fluxos (estações)'}</b>${orig}<b>Destinos</b>${dest}</div>
+    <button type="button" class="pp-bt">+ Detalhes</button></div>`;
+  const pop=L.popup({className:'resumo',maxWidth:320,minWidth:300,autoPanPaddingTopLeft:[20,20],autoPanPaddingBottomRight:[20,20]}).setLatLng(ll).setContent(html).openOn(map);
+  const bt=pop.getElement().querySelector('.pp-bt');
+  bt.onclick=()=>{map.closePopup(pop);show(p,modo,f)};
+}
+const SUP_TXT={PAV:'Pavimentada',DUP:'Duplicada',EOD:'Em obras de duplicação',EOP:'Em obras de pavimentação',IMP:'Implantada',EOI:'Em obras de implantação',LEN:'Leito natural',PLA:'Planejada',TRV:'Travessia',N_PAV:'Não pavimentada'};
+const supDesc=p=>(SUP_TXT[p.superficie]||p.superficie||'—')+(p.obra?` · ${(SUP_TXT[p.obra]||p.obra).toLowerCase()}`:'');
+function showSNV(p,f,ll){  // clique na camada de tráfego DNIT: abre o link correspondente da rede, se houver
+  const cands=G.rede_rodoviaria.features.filter(x=>x.properties.codigo_snv===p.codigo_snv&&active(x.properties));
+  if(cands.length){const best=cands.sort((a,b)=>(b.properties['carga_c'+st.cen+'_t']||0)-(a.properties['carga_c'+st.cen+'_t']||0))[0];resumo(best.properties,'rodo',best,ll);return}
+  SELF=f;realce();
+  $('#det').innerHTML=`<div class="cab"><div class="modo rodo">Trecho SNV (DNIT)</div>
+    <div class="tit">${p.br} <small>/ ${p.uf}</small></div><div class="subt">${p.local_inicio} → ${p.local_fim}</div>
+    <div class="selos"><span class="tag">SNV ${p.codigo_snv}</span><span class="tag ${['PAV','DUP','EOD'].includes(p.superficie)&&!p.obra?'ok':'alerta'}">${supDesc(p)}</span></div></div>
+    <div class="kpis3"><div><span>VMDa</span><b>${p.vmda_total==null?'—':fmt(p.vmda_total)}</b><small>veíc./dia</small></div><div><span>Extensão</span><b>${fmt(p.extensao_km)}</b><small>km</small></div><div><span>km SNV</span><b>${dec(p.km_inicio)}–${dec(p.km_fim)}</b><small>&nbsp;</small></div></div>
+    <div class="item"><b>Tráfego</b>${p.vmda_total==null?'Sem VMDa na fonte':`Crescente ${fmt(p.vmda_crescente)} · decrescente ${fmt(p.vmda_decrescente)} veíc./dia`}</div>
+    <div class="item"><b>Situação (SNV 202607A)</b>${supDesc(p)}${p.estadual_coincidente?` · coincide com ${p.estadual_coincidente}`:''}</div>
+    <div class="item"><b>Observação</b>Este trecho não está na rede de simulação (sem carga modelada).${p.vmda_total!=null?' VMDa: PNCT 2023 (DNIT), média dos links sobre este eixo.':''}</div>`;
+  abrePainel('Trecho SNV (DNIT)');
+}
+/* Ordem de desenho no canvas: polígonos embaixo, linhas e pontos por cima (senão os polígonos "roubam" o clique). */
+function ordenar(){
+  [L_.ti,SEL_L.ti,L_.uc,L_.mun].forEach(l=>{if(l&&map.hasLayer(l)&&l.bringToBack) l.bringToBack()});
+  if(L_hl) L_hl.bringToFront();
+}
+
+/* ======================= O/D — prévia A (arcos agregados) + B (origem sob demanda) + D (Sankey) ======================= */
+const OD_COR={'Rodoviário':'#c2410c','Rodoferroviário':'#1e40af','Rodo-hidroviário':'#0f766e'};
+let ZONA=null;
+map.createPane('arcos'); map.getPane('arcos').style.zIndex=430;
+function odLinhas(){
+  const o=G.od, i=Object.fromEntries(o.campos.map((c,k)=>[c,k]));
+  const okModal=m=>m==='Rodoferroviário'?MODAIS.has('ferro'):MODAIS.has('rodo');   // rodo-hidroviária entra com "Rodoviário"
+  return o.linhas.filter(r=>r[i.cen]===st.cen&&PRODS.has(r[i.produto])&&okModal(r[i.modal])
+    &&(!ZONA||r[i.cod]===ZONA)).map(r=>Object.fromEntries(o.campos.map((c,k)=>[c,r[k]])));
+}
+function curva(a,b,k){ // a,b = [lon,lat]; curva quadrática com "bojo" k × comprimento
+  const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1];
+  const cx=mx-dy*k,cy=my+dx*k,pts=[];
+  for(let t=0;t<=1.0001;t+=1/40){const u=1-t;pts.push([u*u*a[1]+2*u*t*cy+t*t*b[1],u*u*a[0]+2*u*t*cx+t*t*b[0]])}
+  return pts;
+}
+function buildOD(){
+  const g=L.featureGroup(), rows=odLinhas(); if(!rows.length) return g;
+  const agg={};
+  rows.forEach(r=>{const o=ZONA?'zona':r.subregiao, k=o+'|'+r.destino+'|'+r.modal;(agg[k]=agg[k]||{o,d:r.destino,m:r.modal,t:0}).t+=r.t});
+  const arr=Object.values(agg).filter(a=>a.t>=(ZONA?1000:20000)).sort((x,y)=>y.t-x.t);
+  const tmax=ZONA?Math.max(...arr.map(a=>a.t)):5e6;
+  const orig=o=>o==='zona'?G.od.municipios[ZONA].xy:G.od.subregioes[o];
+  // arcos que partem da mesma origem para o mesmo destino abrem em leque (modais diferentes)
+  const nPar={}; arr.forEach(a=>{const k=a.o+a.d;a.i=(nPar[k]=(nPar[k]||0)+1)-1});
+  arr.forEach(a=>{
+    const A=orig(a.o), B=G.od.destinos[a.d].xy, pts=curva(A,B,.18+.09*a.i), w=1.5+20*Math.sqrt(a.t/tmax), cor=OD_COR[a.m]||'#555';
+    L.polyline(pts,{color:'#fff',weight:w+3,opacity:.9,lineCap:'round',interactive:false}).addTo(g);
+    const ln=L.polyline(pts,{color:cor,weight:w,opacity:.82,lineCap:'round'}).addTo(g);
+    const nomeO=a.o==='zona'?G.od.municipios[ZONA].nome:a.o;
+    ln.bindTooltip(`<b>${nomeO} → ${G.od.destinos[a.d].nome}</b><br>${a.m}: ${fmt(a.t)} t/ano<br><i>${nomeCen(st.cen)} · modelo (${st.cen?'CENÁRIO':'ESTIMATIVA'})</i>`,{sticky:true});
+    ln.on('mouseover',()=>ln.setStyle({opacity:1})).on('mouseout',()=>ln.setStyle({opacity:.82}));
+    const p1=pts[pts.length-5],p2=pts[pts.length-1],ang=Math.atan2(p2[1]-p1[1],p2[0]-p1[0])*180/Math.PI;
+    L.marker(pts[pts.length-3],{pane:'arcos',interactive:false,icon:L.divIcon({className:'',iconSize:[12,12],
+      html:`<div class="od-seta" style="color:${cor};transform:rotate(${90-ang}deg) scale(${Math.min(1.8,.8+w/14)})"></div>`})}).addTo(g);
+  });
+  // rótulos das origens e destinos
+  const origens=ZONA?['zona']:[...new Set(arr.map(a=>a.o))];
+  origens.forEach(o=>{const xy=orig(o);L.circleMarker([xy[1],xy[0]],{radius:6,color:'#fff',weight:2.5,fillColor:'#0b2a30',fillOpacity:1})
+    .bindTooltip(o==='zona'?G.od.municipios[ZONA].nome:o,{permanent:true,direction:'left',offset:[-8,0],className:'od-rotulo'}).addTo(g)});
+  [...new Set(arr.map(a=>a.d))].forEach(d=>{const xy=G.od.destinos[d].xy;L.circleMarker([xy[1],xy[0]],{radius:7,color:'#fff',weight:2.5,fillColor:'#0e5a66',fillOpacity:1})
+    .bindTooltip(G.od.destinos[d].nome,{permanent:true,direction:'right',offset:[9,0],className:'od-rotulo'}).addTo(g)});
+  return g;
+}
+// B — origem sob demanda
+const chip=L.control({position:'topright'});
+chip.onAdd=()=>{const d=L.DomUtil.create('div','od-chip');L.DomEvent.disableClickPropagation(d);return d};
+chip.addTo(map);
+function odVisivel(on){
+  if(!on&&ZONA){ZONA=null;document.querySelector('.od-chip').classList.remove('on');$('#det').innerHTML='';L_.od&&map.removeLayer(L_.od);L_.od=buildOD();renderSankey();}
+  if(L_.od) on?L_.od.addTo(map):map.removeLayer(L_.od);
+  document.querySelector('.sankey-card').classList.toggle('oculto',!on);
+}
+function selecionaZona(cod){
+  if(!SEL.has('od')){   // clique no município ativa o filtro "Fluxos O/D" sozinho
+    SEL.add('od'); document.querySelector('[data-sel=od]').checked=true; odVisivel(true); ZONA=null;
+  }
+  ZONA=(ZONA===cod)?null:cod;
+  const el=document.querySelector('.od-chip');
+  if(ZONA){el.innerHTML=`Origem: ${G.od.municipios[ZONA].nome} <button title="Limpar seleção" aria-label="Limpar seleção">✕</button>`;el.classList.add('on');
+    el.querySelector('button').onclick=()=>selecionaZona(ZONA);
+    painelZona();}
+  else{el.classList.remove('on');fechaPainel()}
+  if(L_.od) map.removeLayer(L_.od); L_.od=buildOD(); if(SEL.has('od')) L_.od.addTo(map);
+  renderSankey(); ordenar();
+}
+function painelZona(){
+  SELF=null; realce(); map.closePopup();
+  const rows=odLinhas(), tot=rows.reduce((a,r)=>a+r.t,0), m=G.od.municipios[ZONA];
+  const by={}; rows.forEach(r=>{const k=r.cadeia+' → '+G.od.destinos[r.destino].nome.split(' (')[0];by[k]=(by[k]||0)+r.t});
+  $('#det').innerHTML=`<div class="item"><b>Origem selecionada</b>${m.nome} · ${m.subregiao}</div>
+  <div class="item"><b>Excedente alocado (${nomeCen(st.cen)})</b>${fmt(tot)} t/ano <span class="tag">${st.cen?'CENÁRIO':'ESTIMATIVA'}</span></div>
+  <div class="item"><b>Cadeia → destino</b><table>${Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,v])=>row(k,`${fmt(v)} t · ${(100*v/tot).toFixed(0)}%`)).join('')}</table></div>
+  <div class="item"><b>Como limpar</b>Clique de novo no município ou no ✕ no canto do mapa.</div>`;
+  abrePainel('Origem selecionada');
+}
+// D — Sankey
+const sk=L.control({position:'bottomright'});
+sk.onAdd=()=>{const d=L.DomUtil.create('div','sankey-card oculto');d.innerHTML=`<header title="Arraste para mover"><span class="grip" aria-hidden="true"></span><h3>Fluxo O/D<small id="skSub"></small></h3><button class="min" type="button">Recolher</button></header><div id="skBody"></div>
+  <div class="leg"><span><i style="background:${OD_COR['Rodoviário']}"></i>Rodoviário</span><span><i style="background:${OD_COR['Rodoferroviário']}"></i>Rodoferroviário</span><span><i style="background:${OD_COR['Rodo-hidroviário']}"></i>Rodo-hidroviário</span></div>`;
+  L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);
+  d.querySelector('.min').onclick=()=>{d.classList.toggle('fechado');d.querySelector('.min').textContent=d.classList.contains('fechado')?'Abrir':'Recolher'};
+  return d};
+sk.addTo(map);
+/* Cartão do Sankey arrastável pelo cabeçalho (mouse e toque); a posição fica dentro dos limites do mapa. */
+(function(){
+  const card=document.querySelector('.sankey-card'), head=card.querySelector('header'), box=map.getContainer();
+  let ini=null;
+  const solta=()=>{ if(card.parentElement!==box){const r=card.getBoundingClientRect(),m=box.getBoundingClientRect();
+      box.appendChild(card);card.classList.add('solto');card.style.left=(r.left-m.left)+'px';card.style.top=(r.top-m.top)+'px'} };
+  head.addEventListener('pointerdown',e=>{ if(e.target.closest('button')) return;
+    solta(); const r=card.getBoundingClientRect(); ini={dx:e.clientX-r.left,dy:e.clientY-r.top};
+    head.setPointerCapture(e.pointerId); card.classList.add('arrastando'); map.dragging.disable(); e.preventDefault(); });
+  head.addEventListener('pointermove',e=>{ if(!ini) return; const m=box.getBoundingClientRect();
+    const x=Math.min(Math.max(0,e.clientX-m.left-ini.dx),m.width-card.offsetWidth), y=Math.min(Math.max(0,e.clientY-m.top-ini.dy),m.height-card.offsetHeight);
+    card.style.left=x+'px'; card.style.top=y+'px'; });
+  const fim=e=>{ if(!ini) return; ini=null; card.classList.remove('arrastando'); map.dragging.enable();
+    try{localStorage.setItem('sankeyPos',JSON.stringify({l:card.style.left,t:card.style.top}))}catch(_){} };
+  head.addEventListener('pointerup',fim); head.addEventListener('pointercancel',fim);
+  try{const p=JSON.parse(localStorage.getItem('sankeyPos')||'null'); if(p){box.appendChild(card);card.classList.add('solto');card.style.left=p.l;card.style.top=p.t}}catch(_){}
+  map.on('resize',()=>{ if(!card.classList.contains('solto')) return; const m=box.getBoundingClientRect();
+    card.style.left=Math.min(parseFloat(card.style.left)||0,m.width-card.offsetWidth)+'px'; card.style.top=Math.min(parseFloat(card.style.top)||0,m.height-card.offsetHeight)+'px'; });
+})();
+function renderSankey(){
+  const body=document.getElementById('skBody'); if(!body||!G.od) return;
+  const rows=odLinhas(); document.getElementById('skSub').textContent=`${ZONA?G.od.municipios[ZONA].nome:'Sub-região'} → cadeia logística → porto · ${nomeCen(st.cen)} · ${rotProd()}`;
+  if(!rows.length){body.innerHTML='<p style="padding:10px 14px;margin:0;color:#555f6d">Sem fluxo para o filtro atual.</p>';return}
+  const W=520,H=250,NW=10,PAD=7,TOP=10,BOT=10,X=[118,262,398];
+  const col0=ZONA?[G.od.municipios[ZONA].nome]:[...new Set(rows.map(r=>r.subregiao))];
+  const k0=r=>ZONA?G.od.municipios[ZONA].nome:r.subregiao;
+  const v={},l1={},l2={},modalC={};
+  rows.forEach(r=>{const a=k0(r),b=r.cadeia,c=G.od.destinos[r.destino].nome.split(' (')[0].split(' /')[0];
+    v['0|'+a]=(v['0|'+a]||0)+r.t;v['1|'+b]=(v['1|'+b]||0)+r.t;v['2|'+c]=(v['2|'+c]||0)+r.t;
+    l1[a+'|'+b]=(l1[a+'|'+b]||0)+r.t;l2[b+'|'+c]=(l2[b+'|'+c]||0)+r.t;modalC[b]=r.modal});
+  const tot=rows.reduce((a,r)=>a+r.t,0);
+  const cols=[0,1,2].map(c=>Object.keys(v).filter(k=>k.startsWith(c+'|')).map(k=>({id:k,n:k.slice(2),v:v[k]})).sort((a,b)=>b.v-a.v));
+  const pos={};
+  cols.forEach((nodes,c)=>{const esc=(H-TOP-BOT-PAD*(nodes.length-1))/tot;let y=TOP;
+    nodes.forEach(n=>{n.h=Math.max(2,n.v*esc);n.y=y;n.x=X[c];n.oOut=0;n.oIn=0;pos[n.id]=n;y+=n.h+PAD})});
+  const esc=(H-TOP-BOT-PAD*(Math.max(...cols.map(c=>c.length))-1))/tot;
+  const band=(a,b,t,cor,tip)=>{const w=Math.max(1,t*(a.h/a.v));const y0=a.y+a.oOut+w/2,y1=b.y+b.oIn+w/2;a.oOut+=w;b.oIn+=Math.max(1,t*(b.h/b.v));
+    const x0=a.x+NW,x1=b.x,mx=(x0+x1)/2;return `<path class="sk-link" d="M${x0},${y0}C${mx},${y0} ${mx},${y1} ${x1},${y1}" stroke="${cor}" stroke-width="${w}"><title>${tip}</title></path>`};
+  let svg='';
+  Object.entries(l1).sort((a,b)=>pos['1|'+a[0].split('|')[1]].y-pos['1|'+b[0].split('|')[1]].y).forEach(([k,t])=>{const[a,b]=k.split('|');svg+=band(pos['0|'+a],pos['1|'+b],t,OD_COR[modalC[b]],`${a} → ${b}: ${fmt(t)} t`)});
+  Object.entries(l2).sort((a,b)=>pos['2|'+a[0].split('|')[1]].y-pos['2|'+b[0].split('|')[1]].y).forEach(([k,t])=>{const[b,c]=k.split('|');svg+=band(pos['1|'+b],pos['2|'+c],t,OD_COR[modalC[b]],`${b} → ${c}: ${fmt(t)} t`)});
+  cols.forEach((nodes,c)=>nodes.forEach(n=>{const pct=(100*n.v/tot).toFixed(0);
+    svg+=`<rect class="sk-node" x="${n.x}" y="${n.y}" width="${NW}" height="${n.h}" rx="2"><title>${n.n}: ${fmt(n.v)} t (${pct}%)</title></rect>`;
+    const tx=c===0?n.x-6:n.x+NW+6,anc=c===0?'end':'start',ty=n.y+n.h/2;
+    if(n.h>=7||nodes.length<=4) svg+=`<text class="sk-lab" x="${tx}" y="${ty-1}" text-anchor="${anc}" dominant-baseline="middle">${n.n.replace('Rodo + ','')}</text><text class="sk-val" x="${tx}" y="${ty+10}" text-anchor="${anc}" dominant-baseline="middle">${(n.v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})} Mt · ${pct}%</text>`}));
+  body.innerHTML=`<svg viewBox="0 0 ${W} ${H+14}" role="img" aria-label="Diagrama de Sankey do fluxo origem-destino">${svg}</svg>`;
+}
+
+/* Seleção cumulativa: cada botão liga/desliga um destaque; os ativos se somam no mapa. */
+const SEL=new Set(), SEL_L={};
+function renderSel(){
+  Object.values(SEL_L).forEach(l=>map.removeLayer(l)); Object.keys(SEL_L).forEach(k=>delete SEL_L[k]);
+  if(!G.rede_rodoviaria) return;
+  const halo=(gj,cor,peso,filtro)=>L.featureGroup([
+    L.geoJSON(gj,{filter:filtro,interactive:false,style:{color:'#ffffff',weight:peso+5,opacity:.95,lineCap:'round',lineJoin:'round'}}),
+    L.geoJSON(gj,{filter:filtro,interactive:false,style:{color:cor,weight:peso,opacity:1,lineCap:'round',lineJoin:'round'}})]);
+  if(SEL.has('ti')) SEL_L.ti=L.geoJSON(G.terras_indigenas,{style:{color:'#8a5a00',weight:2.2,fillColor:'#d9a441',fillOpacity:.35},
+    onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip(`<b>TI ${p.nome}</b> (${p.etnia})<br>${p.fase} · ${fmt(p.area_ha)} ha<br><i>FUNAI</i>`,{sticky:true})}});
+  if(SEL.has('ferro')) SEL_L.ferro=halo(G.rede_ferroviaria,'#1e40af',4);
+  if(SEL.has('br158')) SEL_L.br158=halo(G.rede_rodoviaria,'#0b2a30',5,f=>f.properties.rodovia==='158'&&f.properties.uf!=='GO'&&active(f.properties));
+  if(SEL.has('portos')) SEL_L.portos=L.geoJSON(G.terminais_portos,{filter:f=>/Porto|ETC/.test(f.properties.tipo),
+    pointToLayer:(f,ll)=>L.circleMarker(ll,{radius:9,color:'#ffffff',weight:3,fillColor:'#0e5a66',fillOpacity:1}),
+    onEachFeature:(f,l)=>l.bindTooltip(f.properties.nome.split(' (')[0].split(' —')[0],{permanent:true,direction:'right',offset:[10,0],className:'rotulo-sel'})});
+  ['ti','ferro','br158','portos'].forEach(k=>{if(SEL_L[k]) SEL_L[k].addTo(map)});
+  ordenar();
+}
+function toggleCtrl(forcar){
+  const app=$('#app'), b=$('#toggleCtrl');
+  const rec=forcar!==undefined?forcar:!app.classList.contains('recolhido');
+  app.classList.toggle('recolhido',rec);
+  b.setAttribute('aria-expanded',String(!rec)); b.title=rec?'Abrir filtros':'Recolher filtros';
+  const bf=document.getElementById('btFiltros'); if(bf){bf.setAttribute('aria-pressed',String(!rec)); bf.dataset.tip=rec?'Abrir filtros':'Fechar filtros'}
+  try{localStorage.setItem('ctrlRecolhido',rec?'1':'0')}catch(e){}
+  setTimeout(()=>map.invalidateSize(),340);
+}
+function setModo(m,voar,instantaneo){
+  st.modo=m; document.querySelectorAll('[data-modo]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.modo===m)));
+  build(); if(m==='central'&&voar){const g=L.geoJSON(G.rede_rodoviaria,{filter:f=>corrRod(f.properties)&&active(f.properties)});const bb=g.getBounds();
+    G.rede_ferroviaria.features.filter(f=>corrFer(f.properties)).forEach(f=>bb.extend(L.geoJSON(f).getBounds()));instantaneo?map.fitBounds(bb.pad(.03)):map.flyToBounds(bb.pad(.03),{duration:.6})}
+}
+let PADRAO_CAMADAS=null;
+function limparFiltros(){
+  // volta o mapa ao estado de abertura: seleção, origem O/D, painel do trecho, cenário, produto, modal, anos, camadas e modo
+  SEL.clear(); document.querySelectorAll('[data-sel]').forEach(b=>b.checked=false);
+  if(ZONA){ZONA=null;document.querySelector('.od-chip').classList.remove('on')}
+  odVisivel(false); fechaPainel();
+  st.cen=0; document.querySelectorAll('[data-cen]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cen==='0')));
+  ['soja','milho'].forEach(k=>PRODS.add(k)); ['rodo','ferro'].forEach(k=>MODAIS.add(k));
+  document.querySelectorAll('[data-prod],[data-modal]').forEach(b=>b.setAttribute('aria-pressed','true'));
+  st.ano='2025'; st.anoFerro='2025';
+  if(PADRAO_CAMADAS) document.querySelectorAll('[data-l]').forEach(c=>{c.checked=PADRAO_CAMADAS[c.dataset.l]});
+  setModo('central',true);
+  buscaLimpa();
+  aviso('Filtros limpos — mapa no estado inicial');
+}
+function aviso(txt){
+  let t=document.querySelector('.aviso'); if(!t){t=document.createElement('div');t.className='aviso';t.setAttribute('role','status');map.getContainer().appendChild(t)}
+  t.textContent=txt; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),2200);
+}
+function bind(){
+  $('#info .fechar-det').addEventListener('click',fechaPainel);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#app').classList.contains('detalhe'))fechaPainel()});
+  map.on('popupclose',()=>{if(!$('#app').classList.contains('detalhe')){SELF=null;realce()}});
+  PADRAO_CAMADAS=Object.fromEntries([...document.querySelectorAll('[data-l]')].map(c=>[c.dataset.l,c.checked]));
+  $('#btFiltros').addEventListener('click',()=>toggleCtrl());
+  $('#btLimpar').addEventListener('click',limparFiltros);
+  $('#btLegenda').addEventListener('click',()=>legenda());
+  $('#btBusca').addEventListener('click',()=>{abrePop('busca'); if(!$('#buscaPop').hidden) $('#buscaGeo').focus()});
+  $('#buscaPop .pop-fechar').addEventListener('click',()=>{abrePop('busca',false);$('#btBusca').focus()});
+  const bi=$('#buscaGeo');
+  bi.addEventListener('input',()=>{buscar(bi.value); if(!bi.value) buscaLimpa()});
+  bi.addEventListener('keydown',e=>{
+    if(e.key==='ArrowDown'){e.preventDefault();buscaMarca(BUSCA_SEL+1)}
+    else if(e.key==='ArrowUp'){e.preventDefault();buscaMarca(BUSCA_SEL-1)}
+    else if(e.key==='Enter'){e.preventDefault();const it=$('#buscaRes')._itens;if(it&&it.length)buscaVai(it[Math.max(BUSCA_SEL,0)])}
+    else if(e.key==='Escape'&&!$('#buscaRes').hidden){e.stopPropagation();$('#buscaRes').hidden=true;bi.setAttribute('aria-expanded','false')}});
+  $('#buscaRes').addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)buscaVai($('#buscaRes')._itens[+li.dataset.i])});
+  $('#legPop .pop-fechar').addEventListener('click',()=>{legenda(false);$('#btLegenda').focus()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')Object.keys(POPS).forEach(k=>{if(!$(POPS[k][0]).hidden)abrePop(k,false)})});
+  map.on('resize',()=>Object.keys(POPS).forEach(k=>{if(!$(POPS[k][0]).hidden)abrePop(k,true)}));
+  document.querySelectorAll('[data-modo]').forEach(b=>b.addEventListener('click',()=>setModo(b.dataset.modo,true)));
+  $('#toggleCtrl').addEventListener('click',()=>toggleCtrl());
+  $('#veu').addEventListener('click',()=>toggleCtrl(true));
+  toggleCtrl(true);   // abertura: só o mapa; o painel de filtros abre pela aba lateral ou pelo botão Filtros
+  const alterna=(sel,conj,attr)=>document.querySelectorAll(sel).forEach(b=>b.addEventListener('click',()=>{
+    const k=b.dataset[attr]; conj.has(k)?conj.delete(k):conj.add(k); b.setAttribute('aria-pressed',String(conj.has(k)));
+    build();if(ZONA)painelZona();}));
+  alterna('[data-prod]',PRODS,'prod'); alterna('[data-modal]',MODAIS,'modal');
+  document.querySelectorAll('[data-cen]').forEach(b=>b.addEventListener('click',()=>{
+    st.cen=+b.dataset.cen; document.querySelectorAll('[data-cen]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+    build();if(ZONA)painelZona();if(SELF&&$('#app').classList.contains('detalhe')&&SELF.properties.id){const f=SELF;show(f.properties,f.properties.ferrovia?'ferro':'rodo',f)}}));
+  document.querySelectorAll('[data-l]').forEach(c=>c.addEventListener('change',()=>{const l=L_[c.dataset.l];if(!l)return;c.checked?l.addTo(map):map.removeLayer(l);ordenar()}));
+  document.querySelectorAll('[data-sel]').forEach(b=>b.addEventListener('change',()=>{
+    const k=b.dataset.sel, on=b.checked;
+    on?SEL.add(k):SEL.delete(k);
+    if(k==='od') odVisivel(on);
+    renderSel();
+    if(on){const bb=L.latLngBounds([]); [...Object.values(SEL_L),...(SEL.has('od')&&L_.od?[L_.od]:[])].forEach(l=>{try{const x=l.getBounds(); if(x.isValid()) bb.extend(x)}catch(e){}}); if(bb.isValid()) map.flyToBounds(bb.pad(.05),{duration:.6});}
+  }));
+}
+</script>
+</body>
+</html>

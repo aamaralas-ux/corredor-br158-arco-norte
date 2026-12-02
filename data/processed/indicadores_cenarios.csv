@@ -1,0 +1,14 @@
+indicador,C0 — Situação atual,C1 — BR-158/MT pavimentada + contorno TI,C2 — C1 + PA-287/travessia Araguaia/TO-335 + FNS,C3 — C2 + redistribuição multimodal,classificacao
+Carga modelada (t/ano),17651865,17651863,17651853,17651855,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Participação rodoferroviária (%),53.1,52.8,60.7,80.8,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Participação rodo-hidroviária (%),3.0,3.1,2.6,1.3,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Participação rodoviária pura (%),43.9,44.1,36.7,18.0,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Carga via TIPA Palmeirante (t/ano),3058338,3062575,5174904,4759077,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Carga destinada a Itaqui (t/ano),6244817,6243684,7908975,11437275,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Carga que usa a BR-158 (t/ano),13881246,13878435,14139402,14287805,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Custo médio ponderado (R$/t),257.1,257.1,254.0,240.4,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Distância rodoviária média ponderada (km),991.6,1016.4,986.0,902.0,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Tempo médio ponderado (h),61.0,60.9,63.3,70.8,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+t·km rodoviárias (bilhões),17.5,17.9,17.4,15.9,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Viagens de caminhão/ano (carregadas),477076,477073,477075,477080,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
+Eixo R. Cascalheira→Palmeirante (km rodoviários),935.8,1000.3,1023.8,1023.8,ESTIMATIVA (C0) / CENÁRIO (C1–C3); parâmetros HIPÓTESE
